@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:30:38.049892+00:00",
+ "updated": "2026-11-29T14:32:20.825754+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -51,6 +51,18 @@
     "approved_at": "2026-11-16T07:10:55.641565+00:00"
    },
    {
+    "full_name": "jazzenchen/agent-hud-open",
+    "owner": "jazzenchen",
+    "name": "agent-hud-open",
+    "url": "https://github.com/jazzenchen/agent-hud-open",
+    "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+    "stars": 989,
+    "score": 97,
+    "senior": "MCP senior",
+    "reason": "agent-hud-open depends on an MCP SDK",
+    "approved_at": "2026-11-29T14:32:20.825754+00:00"
+   },
+   {
     "full_name": "Cygnux-Labs/Tracekit",
     "owner": "Cygnux-Labs",
     "name": "Tracekit",
@@ -61,18 +73,6 @@
     "senior": "MCP senior",
     "reason": "Tracekit depends on an MCP SDK; 15 skills with a valid SKILL.md (e.g. .claude/skills/agent-flow-bootstrap/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-11-23T06:45:52.089942+00:00"
-   },
-   {
-    "full_name": "erkamyaman/safe-anything",
-    "owner": "erkamyaman",
-    "name": "safe-anything",
-    "url": "https://github.com/erkamyaman/safe-anything",
-    "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-    "stars": 814,
-    "score": 97,
-    "senior": "MCP senior",
-    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-11-27T15:33:44.522211+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -106,7 +106,7 @@
     "name": "rea-video",
     "url": "https://github.com/JuneYaooo/rea-video",
     "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. \u9006\u5411\u4e00\u5207\u89c6\u9891\uff0c\u9010\u4e2a\u955c\u5934\u770b\u662f\u62cd\u7684\u3001AI \u751f\u6210\u7684\u8fd8\u662f\u4ee3\u7801\u505a\u7684\uff0c\u518d\u544a\u8bc9\u4f60\u600e\u4e48\u590d\u523b\uff1b\u62c6\u89e3\u7ed3\u679c\u6309 VIDEO.md \u683c\u5f0f\u8f93\u51fa\u3002",
-    "stars": 13096,
+    "stars": 14407,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rea-video ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/rea-video/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -118,7 +118,7 @@
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-    "stars": 11024,
+    "stars": 11395,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -130,23 +130,23 @@
     "name": "universal-modder",
     "url": "https://github.com/rehan-remade/universal-modder",
     "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-    "stars": 9926,
+    "stars": 9948,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "universal-modder ships a valid SKILL.md or plugin manifest; 39 skills with a valid SKILL.md (e.g. .agents/skills/asset-pipeline/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-10-27T06:55:26.329705+00:00"
    },
    {
-    "full_name": "openfilm/openfilm",
-    "owner": "openfilm",
-    "name": "openfilm",
-    "url": "https://github.com/openfilm/openfilm",
-    "description": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.",
-    "stars": 8170,
+    "full_name": "mdiri-ai/SoduWork",
+    "owner": "mdiri-ai",
+    "name": "SoduWork",
+    "url": "https://github.com/mdiri-ai/SoduWork",
+    "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+    "stars": 8168,
     "score": 100,
     "senior": "Skills & plugins senior",
-    "reason": "openfilm ships a valid SKILL.md or plugin manifest; 4 skills with a valid SKILL.md (e.g. packages/openfilm/manual/canvas/SKILL.md)",
-    "approved_at": "2026-11-25T06:31:18.217763+00:00"
+    "reason": "SoduWork ships a valid SKILL.md or plugin manifest; 39 skills with a valid SKILL.md (e.g. skills/agent-product-design/SKILL.md)",
+    "approved_at": "2026-11-29T14:32:20.825754+00:00"
    }
   ],
   "Agents & SDK": [
