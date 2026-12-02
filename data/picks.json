@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:24:06.387651+00:00",
+ "updated": "2026-12-02T00:17:20.249559+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -51,6 +51,18 @@
     "approved_at": "2026-11-29T14:32:20.825754+00:00"
    },
    {
+    "full_name": "erkamyaman/safe-anything",
+    "owner": "erkamyaman",
+    "name": "safe-anything",
+    "url": "https://github.com/erkamyaman/safe-anything",
+    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+    "stars": 955,
+    "score": 97,
+    "senior": "MCP senior",
+    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-11-30T17:24:06.387651+00:00"
+   },
+   {
     "full_name": "Cygnux-Labs/Tracekit",
     "owner": "Cygnux-Labs",
     "name": "Tracekit",
@@ -61,18 +73,6 @@
     "senior": "MCP senior",
     "reason": "Tracekit depends on an MCP SDK; 15 skills with a valid SKILL.md (e.g. .claude/skills/agent-flow-bootstrap/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-11-23T06:45:52.089942+00:00"
-   },
-   {
-    "full_name": "erkamyaman/safe-anything",
-    "owner": "erkamyaman",
-    "name": "safe-anything",
-    "url": "https://github.com/erkamyaman/safe-anything",
-    "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-    "stars": 814,
-    "score": 97,
-    "senior": "MCP senior",
-    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-11-30T17:24:06.387651+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -118,7 +118,7 @@
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-    "stars": 11395,
+    "stars": 12654,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -151,36 +151,12 @@
   ],
   "Agents & SDK": [
    {
-    "full_name": "PapilotAI/papilot",
-    "owner": "PapilotAI",
-    "name": "papilot",
-    "url": "https://github.com/PapilotAI/papilot",
-    "description": "Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.",
-    "stars": 405,
-    "score": 95,
-    "senior": "Agents senior",
-    "reason": "papilot is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
-    "approved_at": "2026-11-21T06:32:21.973799+00:00"
-   },
-   {
-    "full_name": "ypyik0669/claude-web",
-    "owner": "ypyik0669",
-    "name": "claude-web",
-    "url": "https://github.com/ypyik0669/claude-web",
-    "description": "A GUI workbench for Claude Code and other CLI agents \u00b7 Claude Code \u7684\u53ef\u89c6\u5316\u5de5\u4f5c\u53f0\uff08\u7f51\u9875 + \u684c\u9762\uff09\uff0c\u4e5f\u80fd\u9a71\u52a8 Codex / Gemini CLI / Qwen / OpenCode \u7b49 CLI agent",
-    "stars": 75,
-    "score": 91,
-    "senior": "Agents senior",
-    "reason": "claude-web is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
-    "approved_at": "2026-10-30T06:18:39.239585+00:00"
-   },
-   {
     "full_name": "Leonxlnx/sable",
     "owner": "Leonxlnx",
     "name": "sable",
     "url": "https://github.com/Leonxlnx/sable",
     "description": "A desktop agentic development environment for Claude Code and Codex",
-    "stars": 52,
+    "stars": 55,
     "score": 90,
     "senior": "Agents senior",
     "reason": "sable is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
