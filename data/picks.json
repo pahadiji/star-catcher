@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:19:01.967682+00:00",
+ "updated": "2026-12-05T14:41:38.893198+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -13,18 +13,6 @@
     "senior": "MCP senior",
     "reason": "pinky depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. docs/SKILL.md)",
     "approved_at": "2026-11-09T06:38:27.154982+00:00"
-   },
-   {
-    "full_name": "JosssphZhou/poki",
-    "owner": "JosssphZhou",
-    "name": "poki",
-    "url": "https://github.com/JosssphZhou/poki",
-    "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-    "stars": 1857,
-    "score": 99,
-    "senior": "MCP senior",
-    "reason": "poki depends on an MCP SDK; 4 skills with a valid SKILL.md (e.g. agent/skills/iphone-unlock/SKILL.md)",
-    "approved_at": "2026-11-17T06:37:17.725213+00:00"
    },
    {
     "full_name": "Nimbleway/webrouter",
@@ -73,21 +61,21 @@
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-11-30T17:24:06.387651+00:00"
+   },
+   {
+    "full_name": "Cygnux-Labs/Tracekit",
+    "owner": "Cygnux-Labs",
+    "name": "Tracekit",
+    "url": "https://github.com/Cygnux-Labs/Tracekit",
+    "description": "Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI agents.",
+    "stars": 876,
+    "score": 97,
+    "senior": "MCP senior",
+    "reason": "Tracekit depends on an MCP SDK; 15 skills with a valid SKILL.md (e.g. .claude/skills/agent-flow-bootstrap/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-05T14:41:38.893198+00:00"
    }
   ],
   "Skills & Plugins": [
-   {
-    "full_name": "lemomo-ai/lemo-opuscar",
-    "owner": "lemomo-ai",
-    "name": "lemo-opuscar",
-    "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. \u00b7 \u4e00\u5957\u7528\u4ee3\u7801\u505a\u7247\u7684\u98ce\u683c\u5de5\u5177\u7bb1\uff1a99 \u79cd\u73b0\u6210\u98ce\u683c\uff0c\u4e5f\u80fd\u505a\u51fa\u4f60\u81ea\u5df1\u7684",
-    "stars": 20002,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "lemo-opuscar ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. plugin/skills/lemo-opuscar/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-10-29T06:18:15.914700+00:00"
-   },
    {
     "full_name": "JuneYaooo/rea-video",
     "owner": "JuneYaooo",
@@ -105,8 +93,8 @@
     "owner": "erkamyaman",
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-    "stars": 12654,
+    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "stars": 14259,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -125,6 +113,18 @@
     "approved_at": "2026-10-27T06:55:26.329705+00:00"
    },
    {
+    "full_name": "alchaincyf/huashu-art-motion",
+    "owner": "alchaincyf",
+    "name": "huashu-art-motion",
+    "url": "https://github.com/alchaincyf/huashu-art-motion",
+    "description": "\u827a\u672f\u52a8\u753bskill\uff1a35\u79cd\u827a\u672f\u98ce\u683c\u30019\u79cd\u89e3\u8bf4\u8bed\u6cd5\uff0c\u7528\u4ee3\u7801\u8ba9\u753b\u52a8\u8d77\u6765\u3002",
+    "stars": 8284,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "huashu-art-motion ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
+    "approved_at": "2026-12-03T05:34:40.193860+00:00"
+   },
+   {
     "full_name": "mdiri-ai/SoduWork",
     "owner": "mdiri-ai",
     "name": "SoduWork",
@@ -137,26 +137,38 @@
     "approved_at": "2026-11-29T14:32:20.825754+00:00"
    },
    {
-    "full_name": "alchaincyf/huashu-art-motion",
-    "owner": "alchaincyf",
-    "name": "huashu-art-motion",
-    "url": "https://github.com/alchaincyf/huashu-art-motion",
-    "description": "\u827a\u672f\u52a8\u753bskill\uff1a35\u79cd\u827a\u672f\u98ce\u683c\u30019\u79cd\u89e3\u8bf4\u8bed\u6cd5\uff0c\u7528\u4ee3\u7801\u8ba9\u753b\u52a8\u8d77\u6765\u3002",
-    "stars": 7853,
+    "full_name": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "name": "fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "stars": 6585,
     "score": 100,
     "senior": "Skills & plugins senior",
-    "reason": "huashu-art-motion ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
-    "approved_at": "2026-12-03T05:34:40.193860+00:00"
+    "reason": "fast-anything ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/fast-anything/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-05T14:41:38.893198+00:00"
    }
   ],
   "Agents & SDK": [
+   {
+    "full_name": "microsoft/FreeHand",
+    "owner": "microsoft",
+    "name": "FreeHand",
+    "url": "https://github.com/microsoft/FreeHand",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lo",
+    "stars": 2134,
+    "score": 99,
+    "senior": "Agents senior",
+    "reason": "FreeHand is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
+    "approved_at": "2026-12-05T14:41:38.893198+00:00"
+   },
    {
     "full_name": "Leonxlnx/sable",
     "owner": "Leonxlnx",
     "name": "sable",
     "url": "https://github.com/Leonxlnx/sable",
     "description": "A desktop agentic development environment for Claude Code and Codex",
-    "stars": 60,
+    "stars": 61,
     "score": 90,
     "senior": "Agents senior",
     "reason": "sable is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
