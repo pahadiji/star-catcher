@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-05T14:41:38.893198+00:00",
+ "updated": "2026-12-06T14:41:19.074630+00:00",
  "picks": {
   "MCP Servers": [
    {
-    "full_name": "DIYgod/pinky",
-    "owner": "DIYgod",
-    "name": "pinky",
-    "url": "https://github.com/DIYgod/pinky",
-    "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-    "stars": 2726,
+    "full_name": "wrong-nebula/forma",
+    "owner": "wrong-nebula",
+    "name": "forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+    "stars": 10784,
     "score": 100,
     "senior": "MCP senior",
-    "reason": "pinky depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. docs/SKILL.md)",
-    "approved_at": "2026-11-09T06:38:27.154982+00:00"
+    "reason": "forma depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
+    "approved_at": "2026-12-06T14:41:19.074630+00:00"
    },
    {
     "full_name": "Nimbleway/webrouter",
@@ -20,8 +20,8 @@
     "name": "webrouter",
     "url": "https://github.com/Nimbleway/webrouter",
     "description": "WebRouter is an open source standard that connects your agent to the web",
-    "stars": 1357,
-    "score": 98,
+    "stars": 1642,
+    "score": 99,
     "senior": "MCP senior",
     "reason": "webrouter depends on an MCP SDK; 2 skills with a valid SKILL.md (e.g. .claude/skills/running-webrouter-benchmarks/SKILL.md)",
     "approved_at": "2026-12-04T06:19:01.967682+00:00"
@@ -94,7 +94,7 @@
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "stars": 14259,
+    "stars": 14573,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -168,7 +168,7 @@
     "name": "sable",
     "url": "https://github.com/Leonxlnx/sable",
     "description": "A desktop agentic development environment for Claude Code and Codex",
-    "stars": 61,
+    "stars": 62,
     "score": 90,
     "senior": "Agents senior",
     "reason": "sable is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
