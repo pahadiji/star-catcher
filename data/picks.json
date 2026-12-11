@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:18:06.999765+00:00",
+ "updated": "2026-12-11T22:22:43.804213+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -8,7 +8,7 @@
     "name": "sculta",
     "url": "https://github.com/wrong-nebula/sculta",
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "stars": 13647,
+    "stars": 18415,
     "score": 100,
     "senior": "MCP senior",
     "reason": "sculta depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
@@ -56,23 +56,23 @@
     "name": "safe-anything",
     "url": "https://github.com/erkamyaman/safe-anything",
     "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1076,
+    "stars": 1131,
     "score": 98,
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-11-30T17:24:06.387651+00:00"
    },
    {
-    "full_name": "beluga-labs/beluga",
-    "owner": "beluga-labs",
-    "name": "beluga",
-    "url": "https://github.com/beluga-labs/beluga",
-    "description": "Beluga: AI native IDE designed around AI first development",
-    "stars": 616,
-    "score": 96,
+    "full_name": "KettuAI/Kettu",
+    "owner": "KettuAI",
+    "name": "Kettu",
+    "url": "https://github.com/KettuAI/Kettu",
+    "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+    "stars": 801,
+    "score": 97,
     "senior": "MCP senior",
-    "reason": "beluga depends on an MCP SDK; uses the Anthropic / Claude Agent SDK",
-    "approved_at": "2026-12-10T21:18:06.999765+00:00"
+    "reason": "Kettu depends on an MCP SDK",
+    "approved_at": "2026-12-11T22:22:43.804213+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -101,16 +101,16 @@
     "approved_at": "2026-11-23T06:45:52.089942+00:00"
    },
    {
-    "full_name": "rehan-remade/universal-modder",
-    "owner": "rehan-remade",
-    "name": "universal-modder",
-    "url": "https://github.com/rehan-remade/universal-modder",
-    "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
-    "stars": 9948,
+    "full_name": "ly05010419/MacNativeGames",
+    "owner": "ly05010419",
+    "name": "MacNativeGames",
+    "url": "https://github.com/ly05010419/MacNativeGames",
+    "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
+    "stars": 8632,
     "score": 100,
     "senior": "Skills & plugins senior",
-    "reason": "universal-modder ships a valid SKILL.md or plugin manifest; 39 skills with a valid SKILL.md (e.g. .agents/skills/asset-pipeline/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-10-27T06:55:26.329705+00:00"
+    "reason": "MacNativeGames ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. .claude/skills/install-ra2/SKILL.md)",
+    "approved_at": "2026-12-11T22:22:43.804213+00:00"
    },
    {
     "full_name": "alchaincyf/huashu-art-motion",
@@ -142,7 +142,7 @@
     "name": "100x-engineer-skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "stars": 5849,
+    "stars": 6183,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 28 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -180,7 +180,7 @@
     "name": "opc-agent",
     "url": "https://github.com/catex-lab/opc-agent",
     "description": "\u628a\u672c\u673a\u88c5\u597d\u7684\u591a\u4e2a AI Agent CLI \u6536\u8fdb\u4e00\u4e2a IM \u754c\u9762\uff1a\u5355\u804a\u3001\u62c9\u7fa4\u3001\u6309\u4eba\u5206\u6d3e\u4efb\u52a1\u3002Electron + TypeScript \u684c\u9762\u5e94\u7528\uff0c\u652f\u6301 Claude Code / Codex / Gemini \u7b49\u5341\u4f59\u79cd Agent\u3002",
-    "stars": 47,
+    "stars": 51,
     "score": 90,
     "senior": "Agents senior",
     "reason": "opc-agent is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
