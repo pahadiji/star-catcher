@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:01:24.822912+00:00",
+ "updated": "2026-12-13T20:18:25.544518+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -44,7 +44,7 @@
     "name": "safe-anything",
     "url": "https://github.com/erkamyaman/safe-anything",
     "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1146,
+    "stars": 1159,
     "score": 98,
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -63,16 +63,16 @@
     "approved_at": "2026-12-03T05:34:40.193860+00:00"
    },
    {
-    "full_name": "KettuAI/Kettu",
-    "owner": "KettuAI",
-    "name": "Kettu",
-    "url": "https://github.com/KettuAI/Kettu",
-    "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-    "stars": 907,
-    "score": 97,
+    "full_name": "NVlabs/nanolize",
+    "owner": "NVlabs",
+    "name": "nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+    "stars": 1072,
+    "score": 98,
     "senior": "MCP senior",
-    "reason": "Kettu depends on an MCP SDK",
-    "approved_at": "2026-12-11T22:22:43.804213+00:00"
+    "reason": "nanolize depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. skills/nanolize-run/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-13T20:18:25.544518+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -94,7 +94,7 @@
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "stars": 16337,
+    "stars": 16510,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -125,6 +125,18 @@
     "approved_at": "2026-12-03T05:34:40.193860+00:00"
    },
    {
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "owner": "DeadInternetStudios",
+    "name": "100x-engineer-skill",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "stars": 6785,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 28 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-08T17:09:15.376115+00:00"
+   },
+   {
     "full_name": "EL4CTEO/fast-anything",
     "owner": "EL4CTEO",
     "name": "fast-anything",
@@ -135,18 +147,6 @@
     "senior": "Skills & plugins senior",
     "reason": "fast-anything ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/fast-anything/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-05T14:41:38.893198+00:00"
-   },
-   {
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "owner": "DeadInternetStudios",
-    "name": "100x-engineer-skill",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "stars": 6183,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 28 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-08T17:09:15.376115+00:00"
    }
   ],
   "Agents & SDK": [
