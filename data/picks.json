@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:18:25.544518+00:00",
+ "updated": "2026-12-14T23:18:43.904685+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -27,6 +27,18 @@
     "approved_at": "2026-12-06T14:41:19.074630+00:00"
    },
    {
+    "full_name": "Aaryan1524/Visualize",
+    "owner": "Aaryan1524",
+    "name": "Visualize",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+    "stars": 2017,
+    "score": 99,
+    "senior": "MCP senior",
+    "reason": "Visualize depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
+    "approved_at": "2026-12-14T23:18:43.904685+00:00"
+   },
+   {
     "full_name": "Nimbleway/webrouter",
     "owner": "Nimbleway",
     "name": "webrouter",
@@ -44,7 +56,7 @@
     "name": "safe-anything",
     "url": "https://github.com/erkamyaman/safe-anything",
     "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1159,
+    "stars": 1173,
     "score": 98,
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -61,18 +73,6 @@
     "senior": "MCP senior",
     "reason": "crucible depends on an MCP SDK; 2 skills with a valid SKILL.md (e.g. skills/build-crucible-scene/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-03T05:34:40.193860+00:00"
-   },
-   {
-    "full_name": "NVlabs/nanolize",
-    "owner": "NVlabs",
-    "name": "nanolize",
-    "url": "https://github.com/NVlabs/nanolize",
-    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
-    "stars": 1072,
-    "score": 98,
-    "senior": "MCP senior",
-    "reason": "nanolize depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. skills/nanolize-run/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-13T20:18:25.544518+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -106,7 +106,7 @@
     "name": "MacNativeGames",
     "url": "https://github.com/ly05010419/MacNativeGames",
     "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
-    "stars": 8632,
+    "stars": 8699,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "MacNativeGames ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. .claude/skills/install-ra2/SKILL.md)",
