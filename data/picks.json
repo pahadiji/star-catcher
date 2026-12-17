@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:18:45.306200+00:00",
+ "updated": "2026-12-17T11:54:44.313013+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -13,18 +13,6 @@
     "senior": "MCP senior",
     "reason": "sculta depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
-   },
-   {
-    "full_name": "wrong-nebula/forma",
-    "owner": "wrong-nebula",
-    "name": "forma",
-    "url": "https://github.com/wrong-nebula/forma",
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-    "stars": 10784,
-    "score": 100,
-    "senior": "MCP senior",
-    "reason": "forma depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
-    "approved_at": "2026-12-06T14:41:19.074630+00:00"
    },
    {
     "full_name": "Aaryan1524/Visualize",
@@ -68,11 +56,23 @@
     "name": "Kettu",
     "url": "https://github.com/KettuAI/Kettu",
     "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-    "stars": 1319,
+    "stars": 1388,
     "score": 98,
     "senior": "MCP senior",
     "reason": "Kettu depends on an MCP SDK",
     "approved_at": "2026-12-16T16:18:45.306200+00:00"
+   },
+   {
+    "full_name": "erkamyaman/safe-anything",
+    "owner": "erkamyaman",
+    "name": "safe-anything",
+    "url": "https://github.com/erkamyaman/safe-anything",
+    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+    "stars": 1196,
+    "score": 98,
+    "senior": "MCP senior",
+    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-17T11:54:44.313013+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -113,6 +113,18 @@
     "approved_at": "2026-12-11T22:22:43.804213+00:00"
    },
    {
+    "full_name": "HKUDS/Game-Anything",
+    "owner": "HKUDS",
+    "name": "Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 8144,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "Game-Anything ships a valid SKILL.md or plugin manifest; 37 skills with a valid SKILL.md (e.g. modes/guided/SKILL.md)",
+    "approved_at": "2026-12-17T11:54:44.313013+00:00"
+   },
+   {
     "full_name": "KKKKhazix/agent-autoloop",
     "owner": "KKKKhazix",
     "name": "agent-autoloop",
@@ -135,18 +147,6 @@
     "senior": "Skills & plugins senior",
     "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 28 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
-   },
-   {
-    "full_name": "EL4CTEO/fast-anything",
-    "owner": "EL4CTEO",
-    "name": "fast-anything",
-    "url": "https://github.com/EL4CTEO/fast-anything",
-    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-    "stars": 6585,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "fast-anything ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/fast-anything/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-16T16:18:45.306200+00:00"
    }
   ],
   "Agents & SDK": [
