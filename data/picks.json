@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:00:23.538028+00:00",
+ "updated": "2026-12-20T11:07:05.608085+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -68,7 +68,7 @@
     "name": "safe-anything",
     "url": "https://github.com/erkamyaman/safe-anything",
     "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1196,
+    "stars": 1324,
     "score": 98,
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -77,24 +77,12 @@
   ],
   "Skills & Plugins": [
    {
-    "full_name": "JuneYaooo/rea-video",
-    "owner": "JuneYaooo",
-    "name": "rea-video",
-    "url": "https://github.com/JuneYaooo/rea-video",
-    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. \u9006\u5411\u4e00\u5207\u89c6\u9891\uff0c\u9010\u4e2a\u955c\u5934\u770b\u662f\u62cd\u7684\u3001AI \u751f\u6210\u7684\u8fd8\u662f\u4ee3\u7801\u505a\u7684\uff0c\u518d\u544a\u8bc9\u4f60\u600e\u4e48\u590d\u523b\uff1b\u62c6\u89e3\u7ed3\u679c\u6309 VIDEO.md \u683c\u5f0f\u8f93\u51fa\u3002",
-    "stars": 17187,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "rea-video ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/rea-video/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-11-11T06:32:43.780007+00:00"
-   },
-   {
     "full_name": "erkamyaman/rust-anything",
     "owner": "erkamyaman",
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "stars": 17047,
+    "stars": 17675,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -147,22 +135,21 @@
     "senior": "Skills & plugins senior",
     "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 28 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
-   }
-  ],
-  "Agents & SDK": [
+   },
    {
-    "full_name": "Leonxlnx/sable",
-    "owner": "Leonxlnx",
-    "name": "sable",
-    "url": "https://github.com/Leonxlnx/sable",
-    "description": "A desktop agentic development environment for Claude Code and Codex",
-    "stars": 63,
-    "score": 90,
-    "senior": "Agents senior",
-    "reason": "sable is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
-    "approved_at": "2026-11-22T06:29:42.254306+00:00"
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "name": "ACE-Music-V1-Flash",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "stars": 6144,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-20T11:07:05.608085+00:00"
    }
   ],
+  "Agents & SDK": [],
   "Dev Tools & CLI": [],
   "Prompts & Guides": [],
   "Apps & UIs": []
