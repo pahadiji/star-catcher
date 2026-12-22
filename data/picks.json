@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:30:38.070391+00:00",
+ "updated": "2026-12-22T12:58:27.255088+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -15,6 +15,18 @@
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
    },
    {
+    "full_name": "nexu-io/opentv",
+    "owner": "nexu-io",
+    "name": "opentv",
+    "url": "https://github.com/nexu-io/opentv",
+    "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
+    "stars": 2134,
+    "score": 99,
+    "senior": "MCP senior",
+    "reason": "opentv depends on an MCP SDK; 23 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-18T11:36:02.930042+00:00"
+   },
+   {
     "full_name": "Aaryan1524/Visualize",
     "owner": "Aaryan1524",
     "name": "Visualize",
@@ -25,18 +37,6 @@
     "senior": "MCP senior",
     "reason": "Visualize depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
     "approved_at": "2026-12-14T23:18:43.904685+00:00"
-   },
-   {
-    "full_name": "nexu-io/opentv",
-    "owner": "nexu-io",
-    "name": "opentv",
-    "url": "https://github.com/nexu-io/opentv",
-    "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-    "stars": 1930,
-    "score": 99,
-    "senior": "MCP senior",
-    "reason": "opentv depends on an MCP SDK; 22 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-18T11:36:02.930042+00:00"
    },
    {
     "full_name": "TubeLabHQ/youtube-research-skills",
@@ -68,7 +68,7 @@
     "name": "safe-anything",
     "url": "https://github.com/erkamyaman/safe-anything",
     "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1335,
+    "stars": 1338,
     "score": 98,
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -113,6 +113,18 @@
     "approved_at": "2026-12-17T11:54:44.313013+00:00"
    },
    {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "owner": "ACE-Music",
+    "name": "ACE-Music-V1-Flash",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "stars": 7609,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-20T11:07:05.608085+00:00"
+   },
+   {
     "full_name": "KKKKhazix/agent-autoloop",
     "owner": "KKKKhazix",
     "name": "agent-autoloop",
@@ -123,18 +135,6 @@
     "senior": "Skills & plugins senior",
     "reason": "agent-autoloop ships a valid SKILL.md or plugin manifest; 10 skills with a valid SKILL.md (e.g. examples/recipes/browser-handoff/SKILL.md)",
     "approved_at": "2026-12-16T01:31:40.863631+00:00"
-   },
-   {
-    "full_name": "ACE-Music/ACE-Music-V1-Flash",
-    "owner": "ACE-Music",
-    "name": "ACE-Music-V1-Flash",
-    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 7025,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-20T11:07:05.608085+00:00"
    },
    {
     "full_name": "DeadInternetStudios/100x-engineer-skill",
