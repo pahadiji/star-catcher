@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:58:27.255088+00:00",
+ "updated": "2026-12-23T12:40:00.886386+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -8,10 +8,10 @@
     "name": "sculta",
     "url": "https://github.com/wrong-nebula/sculta",
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "stars": 19340,
+    "stars": 36518,
     "score": 100,
     "senior": "MCP senior",
-    "reason": "sculta depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
+    "reason": "sculta depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. skills/sculta/SKILL.md)",
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
    },
    {
@@ -20,10 +20,10 @@
     "name": "opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-    "stars": 2134,
-    "score": 99,
+    "stars": 2296,
+    "score": 100,
     "senior": "MCP senior",
-    "reason": "opentv depends on an MCP SDK; 23 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
+    "reason": "opentv depends on an MCP SDK; 25 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-18T11:36:02.930042+00:00"
    },
    {
@@ -89,6 +89,18 @@
     "approved_at": "2026-11-23T06:45:52.089942+00:00"
    },
    {
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "owner": "DeadInternetStudios",
+    "name": "100x-engineer-skill",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "stars": 9185,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 30 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-08T17:09:15.376115+00:00"
+   },
+   {
     "full_name": "ly05010419/MacNativeGames",
     "owner": "ly05010419",
     "name": "MacNativeGames",
@@ -135,18 +147,6 @@
     "senior": "Skills & plugins senior",
     "reason": "agent-autoloop ships a valid SKILL.md or plugin manifest; 10 skills with a valid SKILL.md (e.g. examples/recipes/browser-handoff/SKILL.md)",
     "approved_at": "2026-12-16T01:31:40.863631+00:00"
-   },
-   {
-    "full_name": "DeadInternetStudios/100x-engineer-skill",
-    "owner": "DeadInternetStudios",
-    "name": "100x-engineer-skill",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "stars": 6785,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 28 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-08T17:09:15.376115+00:00"
    }
   ],
   "Agents & SDK": [],
