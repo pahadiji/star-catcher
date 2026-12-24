@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:40:00.886386+00:00",
+ "updated": "2026-12-24T12:47:12.274940+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -13,6 +13,30 @@
     "senior": "MCP senior",
     "reason": "sculta depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. skills/sculta/SKILL.md)",
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
+   },
+   {
+    "full_name": "EL4CTEO/fast-anything",
+    "owner": "EL4CTEO",
+    "name": "fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "stars": 8218,
+    "score": 100,
+    "senior": "MCP senior",
+    "reason": "fast-anything depends on an MCP SDK; 4 skills with a valid SKILL.md (e.g. skills/fast-anything/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-24T12:47:12.274940+00:00"
+   },
+   {
+    "full_name": "DIYgod/pinky",
+    "owner": "DIYgod",
+    "name": "pinky",
+    "url": "https://github.com/DIYgod/pinky",
+    "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+    "stars": 3618,
+    "score": 100,
+    "senior": "MCP senior",
+    "reason": "pinky depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. docs/SKILL.md)",
+    "approved_at": "2026-12-24T12:47:12.274940+00:00"
    },
    {
     "full_name": "nexu-io/opentv",
@@ -49,30 +73,6 @@
     "senior": "MCP senior",
     "reason": "youtube-research-skills depends on an MCP SDK; 18 skills with a valid SKILL.md (e.g. skills/audit-channel-risk/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-16T01:31:40.863631+00:00"
-   },
-   {
-    "full_name": "KettuAI/Kettu",
-    "owner": "KettuAI",
-    "name": "Kettu",
-    "url": "https://github.com/KettuAI/Kettu",
-    "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-    "stars": 1388,
-    "score": 98,
-    "senior": "MCP senior",
-    "reason": "Kettu depends on an MCP SDK",
-    "approved_at": "2026-12-16T16:18:45.306200+00:00"
-   },
-   {
-    "full_name": "erkamyaman/safe-anything",
-    "owner": "erkamyaman",
-    "name": "safe-anything",
-    "url": "https://github.com/erkamyaman/safe-anything",
-    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1338,
-    "score": 98,
-    "senior": "MCP senior",
-    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-19T11:00:23.538028+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -130,7 +130,7 @@
     "name": "ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 7609,
+    "stars": 7988,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
