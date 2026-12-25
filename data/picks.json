@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:47:12.274940+00:00",
+ "updated": "2026-12-25T12:35:02.603910+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -94,23 +94,11 @@
     "name": "100x-engineer-skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-    "stars": 9185,
+    "stars": 9802,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "100x-engineer-skill ships a valid SKILL.md or plugin manifest; 30 skills with a valid SKILL.md (e.g. plugins/100x/skills/100x-adhd/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-08T17:09:15.376115+00:00"
-   },
-   {
-    "full_name": "ly05010419/MacNativeGames",
-    "owner": "ly05010419",
-    "name": "MacNativeGames",
-    "url": "https://github.com/ly05010419/MacNativeGames",
-    "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
-    "stars": 8699,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "MacNativeGames ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. .claude/skills/install-ra2/SKILL.md)",
-    "approved_at": "2026-12-11T22:22:43.804213+00:00"
    },
    {
     "full_name": "HKUDS/Game-Anything",
@@ -147,6 +135,18 @@
     "senior": "Skills & plugins senior",
     "reason": "agent-autoloop ships a valid SKILL.md or plugin manifest; 10 skills with a valid SKILL.md (e.g. examples/recipes/browser-handoff/SKILL.md)",
     "approved_at": "2026-12-16T01:31:40.863631+00:00"
+   },
+   {
+    "full_name": "pierridotite/mobile-agent-testers",
+    "owner": "pierridotite",
+    "name": "mobile-agent-testers",
+    "url": "https://github.com/pierridotite/mobile-agent-testers",
+    "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+    "stars": 5262,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "mobile-agent-testers ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. plugins/mobile-agent-testers/skills/setup/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-25T12:35:02.603910+00:00"
    }
   ],
   "Agents & SDK": [],
