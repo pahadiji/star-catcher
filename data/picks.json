@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:35:02.603910+00:00",
+ "updated": "2026-12-26T11:55:12.728888+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -51,18 +51,6 @@
     "approved_at": "2026-12-18T11:36:02.930042+00:00"
    },
    {
-    "full_name": "Aaryan1524/Visualize",
-    "owner": "Aaryan1524",
-    "name": "Visualize",
-    "url": "https://github.com/Aaryan1524/Visualize",
-    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-    "stars": 2017,
-    "score": 99,
-    "senior": "MCP senior",
-    "reason": "Visualize depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. SKILL.md)",
-    "approved_at": "2026-12-14T23:18:43.904685+00:00"
-   },
-   {
     "full_name": "TubeLabHQ/youtube-research-skills",
     "owner": "TubeLabHQ",
     "name": "youtube-research-skills",
@@ -73,6 +61,18 @@
     "senior": "MCP senior",
     "reason": "youtube-research-skills depends on an MCP SDK; 18 skills with a valid SKILL.md (e.g. skills/audit-channel-risk/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-16T01:31:40.863631+00:00"
+   },
+   {
+    "full_name": "KettuAI/Kettu",
+    "owner": "KettuAI",
+    "name": "Kettu",
+    "url": "https://github.com/KettuAI/Kettu",
+    "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+    "stars": 1388,
+    "score": 98,
+    "senior": "MCP senior",
+    "reason": "Kettu depends on an MCP SDK",
+    "approved_at": "2026-12-26T11:55:12.728888+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -82,7 +82,7 @@
     "name": "rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "stars": 17822,
+    "stars": 18424,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "rust-anything ships a valid SKILL.md or plugin manifest; 3 skills with a valid SKILL.md (e.g. directory/skills/rust-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -106,10 +106,10 @@
     "name": "Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
-    "stars": 8144,
+    "stars": 9497,
     "score": 100,
     "senior": "Skills & plugins senior",
-    "reason": "Game-Anything ships a valid SKILL.md or plugin manifest; 37 skills with a valid SKILL.md (e.g. modes/guided/SKILL.md)",
+    "reason": "Game-Anything ships a valid SKILL.md or plugin manifest; 42 skills with a valid SKILL.md (e.g. integrations/skills/ga-accessibility/SKILL.md)",
     "approved_at": "2026-12-17T11:54:44.313013+00:00"
    },
    {
@@ -118,23 +118,11 @@
     "name": "ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 7988,
+    "stars": 8145,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-20T11:07:05.608085+00:00"
-   },
-   {
-    "full_name": "KKKKhazix/agent-autoloop",
-    "owner": "KKKKhazix",
-    "name": "agent-autoloop",
-    "url": "https://github.com/KKKKhazix/agent-autoloop",
-    "description": "\u8ba9\u4f60\u7684\u547d\u4ee4\u884c Agent \u5728\u540e\u53f0\u81ea\u5df1\u63a5\u6d3b\u3001\u81ea\u5df1\u8ddf\u8fdb\u5230\u5e95\uff1b\u5e73\u65f6\u4e0d\u70e6\u4f60\uff0c\u9047\u5230\u62ff\u4e0d\u51c6\u7684\u4e8b\u624d\u53d1\u5361\u7247\u627e\u4f60\u62cd\u677f\u3002",
-    "stars": 7439,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "agent-autoloop ships a valid SKILL.md or plugin manifest; 10 skills with a valid SKILL.md (e.g. examples/recipes/browser-handoff/SKILL.md)",
-    "approved_at": "2026-12-16T01:31:40.863631+00:00"
    },
    {
     "full_name": "pierridotite/mobile-agent-testers",
@@ -147,6 +135,18 @@
     "senior": "Skills & plugins senior",
     "reason": "mobile-agent-testers ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. plugins/mobile-agent-testers/skills/setup/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-25T12:35:02.603910+00:00"
+   },
+   {
+    "full_name": "erkamyaman/unslop-anything",
+    "owner": "erkamyaman",
+    "name": "unslop-anything",
+    "url": "https://github.com/erkamyaman/unslop-anything",
+    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+    "stars": 5221,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "unslop-anything ships a valid SKILL.md or plugin manifest; 36 skills with a valid SKILL.md (e.g. rust/app-cases/install-dir.out/skills-out/unslop-anything/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-26T11:55:12.728888+00:00"
    }
   ],
   "Agents & SDK": [],
