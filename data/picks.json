@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:55:12.728888+00:00",
+ "updated": "2026-12-27T12:02:20.463062+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -44,10 +44,10 @@
     "name": "opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-    "stars": 2296,
+    "stars": 2675,
     "score": 100,
     "senior": "MCP senior",
-    "reason": "opentv depends on an MCP SDK; 25 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
+    "reason": "opentv depends on an MCP SDK; 26 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-18T11:36:02.930042+00:00"
    },
    {
@@ -118,23 +118,23 @@
     "name": "ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 8145,
+    "stars": 8289,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-20T11:07:05.608085+00:00"
    },
    {
-    "full_name": "pierridotite/mobile-agent-testers",
-    "owner": "pierridotite",
-    "name": "mobile-agent-testers",
-    "url": "https://github.com/pierridotite/mobile-agent-testers",
-    "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
-    "stars": 5262,
+    "full_name": "zheznanohana/nekodrop",
+    "owner": "zheznanohana",
+    "name": "nekodrop",
+    "url": "https://github.com/zheznanohana/nekodrop",
+    "description": "One radio, two worlds, never offline \u2014 native AirDrop on Windows over the Wi-Fi card already inside your laptop. \uff5c \u4e00\u5757\u7f51\u5361\uff0c\u4e24\u4e2a\u4e16\u754c\uff0c\u6c38\u4e0d\u6389\u7ebf \u2014 \u7528\u7b14\u8bb0\u672c\u81ea\u5e26\u65e0\u7ebf\u7f51\u5361\u5728 Windows \u4e0a\u539f\u751f\u6536\u53d1 AirDrop\uff0cWi-Fi \u7167\u5e38\u4e0a\u7f51\uff0c\u65e0\u9700\u5916\u63a5\u7f51\u5361\u3001\u865a\u62df\u673a\u6216 Mac\u3002",
+    "stars": 5697,
     "score": 100,
     "senior": "Skills & plugins senior",
-    "reason": "mobile-agent-testers ships a valid SKILL.md or plugin manifest; 2 skills with a valid SKILL.md (e.g. plugins/mobile-agent-testers/skills/setup/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-25T12:35:02.603910+00:00"
+    "reason": "nekodrop ships a valid SKILL.md or plugin manifest; 16 skills with a valid SKILL.md (e.g. .agents/skills/add-wifi-card/SKILL.md)",
+    "approved_at": "2026-12-27T12:02:20.463062+00:00"
    },
    {
     "full_name": "erkamyaman/unslop-anything",
@@ -142,14 +142,27 @@
     "name": "unslop-anything",
     "url": "https://github.com/erkamyaman/unslop-anything",
     "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-    "stars": 5221,
+    "stars": 5299,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "unslop-anything ships a valid SKILL.md or plugin manifest; 36 skills with a valid SKILL.md (e.g. rust/app-cases/install-dir.out/skills-out/unslop-anything/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-26T11:55:12.728888+00:00"
    }
   ],
-  "Agents & SDK": [],
+  "Agents & SDK": [
+   {
+    "full_name": "AryanPatelx/free-model-aggregator",
+    "owner": "AryanPatelx",
+    "name": "free-model-aggregator",
+    "url": "https://github.com/AryanPatelx/free-model-aggregator",
+    "description": "Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter :free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.",
+    "stars": 33,
+    "score": 89,
+    "senior": "Agents senior",
+    "reason": "free-model-aggregator is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
+    "approved_at": "2026-12-27T12:02:20.463062+00:00"
+   }
+  ],
   "Dev Tools & CLI": [],
   "Prompts & Guides": [],
   "Apps & UIs": []

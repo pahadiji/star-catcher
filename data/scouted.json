@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:53:17.349876+00:00",
+ "updated": "2026-12-27T12:00:08.320947+00:00",
  "demoed_this_run": 75,
  "candidates": [
   {
@@ -17,7 +17,7 @@
    ],
    "license": "MIT",
    "created_at": "2026-11-25T08:21:51Z",
-   "pushed_at": "2026-12-26T11:10:29Z",
+   "pushed_at": "2026-12-27T11:10:26Z",
    "scout": "plugins",
    "kinds": [
     "plugin",
@@ -38,7 +38,7 @@
    "score": 90,
    "category": "Skills & Plugins",
    "first_scouted": "2026-11-27T15:30:13.789902+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
   },
   {
    "full_name": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
@@ -46,7 +46,7 @@
    "name": "awesome-web-scraping-skills",
    "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
    "description": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.",
-   "stars": 301,
+   "stars": 314,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -59,7 +59,7 @@
    ],
    "license": null,
    "created_at": "2026-11-26T16:19:09Z",
-   "pushed_at": "2026-12-26T11:40:29Z",
+   "pushed_at": "2026-12-27T11:46:52Z",
    "scout": "skills",
    "kinds": [],
    "checks": {
@@ -72,7 +72,7 @@
    "score": 44,
    "category": "Skills & Plugins",
    "first_scouted": "2026-12-04T06:16:37.730714+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
   },
   {
    "full_name": "nexu-io/opengame",
@@ -80,7 +80,7 @@
    "name": "opengame",
    "url": "https://github.com/nexu-io/opengame",
    "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "stars": 7776,
+   "stars": 7833,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -93,7 +93,7 @@
    ],
    "license": "Apache-2.0",
    "created_at": "2026-11-25T10:35:45Z",
-   "pushed_at": "2026-12-26T11:52:53Z",
+   "pushed_at": "2026-12-27T11:56:18Z",
    "scout": "skills",
    "kinds": [
     "mcp",
@@ -113,7 +113,2781 @@
    "score": 100,
    "category": "MCP Servers",
    "first_scouted": "2026-11-27T15:30:13.789902+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "dreamshiftdev/dreamshift",
+   "owner": "dreamshiftdev",
+   "name": "dreamshift",
+   "url": "https://github.com/dreamshiftdev/dreamshift",
+   "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+   "stars": 490,
+   "topics": [
+    "agents",
+    "ai-agent",
+    "ai-agents",
+    "android",
+    "anthropic",
+    "automation",
+    "background-agents",
+    "claude"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-03T22:49:52Z",
+   "pushed_at": "2026-12-27T12:01:00Z",
+   "scout": "repos",
+   "kinds": [
+    "agent",
+    "mcp",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. kit/coordinator/skills/subagents/SKILL.md)",
+    "depends on an MCP SDK",
+    "uses the Anthropic / Claude Agent SDK"
+   ],
+   "score": 96,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-19T10:57:59.162554+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "ThinkFlowLab/openSkydive",
+   "owner": "ThinkFlowLab",
+   "name": "openSkydive",
+   "url": "https://github.com/ThinkFlowLab/openSkydive",
+   "description": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
+   "stars": 424,
+   "topics": [
+    "ai-agent",
+    "claude",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "desktop-agent",
+    "desktop-automation",
+    "gui-agent"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-15T21:38:45Z",
+   "pushed_at": "2026-12-27T12:01:10Z",
+   "scout": "repos",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 55,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "imagine-art/CreativeWorkshop-for-Agents",
+   "owner": "imagine-art",
+   "name": "CreativeWorkshop-for-Agents",
+   "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+   "description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
+   "stars": 121,
+   "topics": [
+    "agent-tools",
+    "audio-processing",
+    "background-removal",
+    "claude-code",
+    "claude-code-skills",
+    "creative-tools",
+    "design-tools",
+    "fonts"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-18T07:55:31Z",
+   "pushed_at": "2026-12-27T06:24:34Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/creative-workshop/SKILL.md)"
+   ],
+   "score": 92,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-22T12:55:47.603962+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "krewbot-organization/LocalMuse",
+   "owner": "krewbot-organization",
+   "name": "LocalMuse",
+   "url": "https://github.com/krewbot-organization/LocalMuse",
+   "description": "Open-source Meta Muse alternative for Mac + iPhone. One-click supports the best local model for your Mac",
+   "stars": 38,
+   "topics": [
+    "ai-agent",
+    "ai-assistant",
+    "apple-silicon",
+    "browser-automation",
+    "claude",
+    "ios",
+    "llama-cpp",
+    "llm"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-06T00:02:24Z",
+   "pushed_at": "2026-12-27T04:10:10Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "3 skills with a valid SKILL.md (e.g. server/src/skills/builtin/krewbot-setup/SKILL.md)"
+   ],
+   "score": 89,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-14T23:15:38.627783+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "arpitpatel25/ReadAnyDoc",
+   "owner": "arpitpatel25",
+   "name": "ReadAnyDoc",
+   "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+   "description": "ReadAnyDoc: open-source document parsing and intelligent document processing (IDP) for LLMs, a Reducto alternative. Parses PDFs, scans and forms into Markdown, tables and typed data with a citation for most values. Claude Haiku or any model. Python library, MCP server, Reducto-compatible API.",
+   "stars": 28,
+   "topics": [
+    "citations",
+    "claude",
+    "docling-alternative",
+    "document-ai",
+    "document-parser",
+    "document-parsing",
+    "intelligent-document-processing",
+    "invoice-parsing"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-11-14T16:48:58Z",
+   "pushed_at": "2026-12-27T11:49:31Z",
+   "scout": "plugins",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. plugins/readanydoc-skills/skills/read-documents/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 88,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-02T00:14:33.482011+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "imagine-art/skills",
+   "owner": "imagine-art",
+   "name": "skills",
+   "url": "https://github.com/imagine-art/skills",
+   "description": "Claude Code, Claude, Codex and Cursor plugin + skills for AI image, video, voiceover and SFX generation via the ImagineArt MCP.",
+   "stars": 38,
+   "topics": [
+    "agent-skills",
+    "ai-image-generation",
+    "ai-tools",
+    "ai-video-generation",
+    "claude-code",
+    "claude-plugin",
+    "claude-skills",
+    "codex"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-08T09:57:30Z",
+   "pushed_at": "2026-12-27T10:12:20Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin"
+   ],
+   "checks": {
+    "skill_manifest": false,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "SKILL.md found but its frontmatter lacks a name or a real description",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 74,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-24T12:44:43.879018+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "A79-ai/ampup-memory",
+   "owner": "A79-ai",
+   "name": "ampup-memory",
+   "url": "https://github.com/A79-ai/ampup-memory",
+   "description": "Open-source long-term memory for AI agents, stored in your own S3 bucket, Snowflake, Databricks or Google Cloud as Apache Iceberg tables, or on your laptop. Shared across agents with per-user permissions. Learns from past runs. Python, TypeScript, HTTP API, MCP, LangGraph, LlamaIndex, Claude Code.",
+   "stars": 75,
+   "topics": [
+    "agent-memory",
+    "ai-agents",
+    "ai-memory",
+    "apache-iceberg",
+    "claude-code",
+    "coding-agents",
+    "data-lake",
+    "langgraph"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-11-10T17:37:16Z",
+   "pushed_at": "2026-12-27T11:18:40Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "8 skills with a valid SKILL.md (e.g. .claude/skills/aws-marketplace-e2e/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 91,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "hoanganh8389/open-silk",
+   "owner": "hoanganh8389",
+   "name": "open-silk",
+   "url": "https://github.com/hoanganh8389/open-silk",
+   "description": "Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.",
+   "stars": 68,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-native",
+    "business-apps",
+    "business-framework",
+    "claude-code",
+    "context-engineering",
+    "dual-trust"
+   ],
+   "license": "GPL-2.0",
+   "created_at": "2026-11-27T16:22:38Z",
+   "pushed_at": "2026-12-27T11:52:45Z",
+   "scout": "plugins",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/business-specification/SKILL.md)"
+   ],
+   "score": 91,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "caglarsu/ai-coders-library",
+   "owner": "caglarsu",
+   "name": "ai-coders-library",
+   "url": "https://github.com/caglarsu/ai-coders-library",
+   "description": "Curated AI skills, tools, and workflows built for AI-assisted developers. Drop this repo link into your AI agent and let it automatically discover, select, and configure exactly what your project needs.",
+   "stars": 104,
+   "topics": [
+    "ai-agents",
+    "ai-coding",
+    "ai-tools",
+    "awesome-list",
+    "claude-code",
+    "codex",
+    "llm",
+    "llms-txt"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-25T12:25:53Z",
+   "pushed_at": "2026-12-27T11:09:44Z",
+   "scout": "plugins",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 52,
+   "category": "MCP Servers",
+   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Dankosik/cargo-modernize",
+   "owner": "Dankosik",
+   "name": "cargo-modernize",
+   "url": "https://github.com/Dankosik/cargo-modernize",
+   "description": "Version-accurate Rust modernization knowledge catalog, AI agent skill, and fast read-only workspace scanner (Rust 1.64-1.100)",
+   "stars": 22,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "cargo",
+    "cargo-plugin",
+    "claude-code",
+    "claude-plugin",
+    "claude-skills",
+    "clippy"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-11-27T00:31:53Z",
+   "pushed_at": "2026-12-27T11:42:43Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin"
+   ],
+   "checks": {
+    "skill_manifest": false,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "SKILL.md found but its frontmatter lacks a name or a real description",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 73,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-03T05:31:12.692981+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "shifulegend/claude-ready",
+   "owner": "shifulegend",
+   "name": "claude-ready",
+   "url": "https://github.com/shifulegend/claude-ready",
+   "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+   "stars": 310,
+   "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-coding",
+    "ai-engineering",
+    "ai-governance",
+    "ai-safety",
+    "ai-tools",
+    "claude-cod"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-28T20:31:38Z",
+   "pushed_at": "2026-12-27T03:00:34Z",
+   "scout": "skills",
+   "kinds": [
+    "plugin"
+   ],
+   "checks": {
+    "skill_manifest": false,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "SKILL.md found but its frontmatter lacks a name or a real description",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 79,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "jeffzyliu/dofile",
+   "owner": "jeffzyliu",
+   "name": "dofile",
+   "url": "https://github.com/jeffzyliu/dofile",
+   "description": "Run Stata-syntax .do files without a Stata license: in your browser, on the command line, or from an AI agent over MCP. The browser editor needs no install and no account: the engine runs inside the page, on your own computer. Vendors OpenDTA, an open source reimplementation of Stata 14.",
+   "stars": 53,
+   "topics": [
+    "claude-plugin",
+    "dofile",
+    "econometrics",
+    "mcp",
+    "mcp-server",
+    "python",
+    "stata",
+    "statistics"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-05T04:58:12Z",
+   "pushed_at": "2026-12-27T07:26:39Z",
+   "scout": "plugins",
+   "kinds": [
+    "mcp",
+    "plugin"
+   ],
+   "checks": {
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 90,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "rgment-dev/Tisty",
+   "owner": "rgment-dev",
+   "name": "Tisty",
+   "url": "https://github.com/rgment-dev/Tisty",
+   "description": "\ud83e\uddab Shared working memory for you and your AI agent: Markdown notes, documents and tasks on your disk, for Windows and macOS. It works without an agent too, the traditional way. Local MCP server for GitHub Copilot, Claude Code, Codex and Cursor. Open source, no account.",
+   "stars": 34,
+   "topics": [
+    "agent-memory",
+    "ai-agent-memory",
+    "ai-agents",
+    "ai-context",
+    "ai-memory",
+    "context-engineering",
+    "local-first",
+    "markdown"
+   ],
+   "license": "AGPL-3.0",
+   "created_at": "2026-11-26T04:35:45Z",
+   "pushed_at": "2026-12-27T12:01:14Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "9 skills with a valid SKILL.md (e.g. crates/tisty-core/src/agents/fixtures/SKILL.md)"
+   ],
+   "score": 89,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "ACE-Music/ACE-Music-V1-Flash",
+   "owner": "ACE-Music",
+   "name": "ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "stars": 8289,
+   "topics": [
+    "llama-cpp",
+    "local-ai",
+    "looped-transformer",
+    "mlx",
+    "music-generation",
+    "song-generation",
+    "text-to-audio",
+    "text-to-music"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-11T04:21:45Z",
+   "pushed_at": "2026-12-27T11:06:36Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 100,
+   "category": "Other",
+   "first_scouted": "2026-12-20T11:04:25.885637+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "owner": "ersinkoc",
+   "name": "phonebox",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+   "stars": 20124,
+   "topics": [
+    "ai-coding",
+    "android",
+    "claude-code",
+    "codex",
+    "control-deck",
+    "dashboard",
+    "desk-panel",
+    "dotnet"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-07T16:45:16Z",
+   "pushed_at": "2026-12-27T11:56:28Z",
+   "scout": "repos",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 60,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-11-18T06:34:52.364018+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "mrbusysky/ecu",
+   "owner": "mrbusysky",
+   "name": "ecu",
+   "url": "https://github.com/mrbusysky/ecu",
+   "description": "ECU (Engine Control Unit) helps AI coding agents build, test, debug and review C++ plugins and gameplay code for Unreal Engine 5.9. It supports 22 ai agents/clients",
+   "stars": 42,
+   "topics": [
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-code-skill",
+    "claude-desktop",
+    "claude-plugin",
+    "claude-skill"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-12T00:37:43Z",
+   "pushed_at": "2026-12-26T18:04:38Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "63 skills with a valid SKILL.md (e.g. .adal/skills/ecu-setup-adal/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 89,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-17T11:52:36.038009+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "itsflownium/mercury-hermes-rust-rewrite",
+   "owner": "itsflownium",
+   "name": "mercury-hermes-rust-rewrite",
+   "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
+   "description": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
+   "stars": 246,
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-assistant",
+    "chatgpt-alternative",
+    "cross-platform",
+    "desktop-app",
+    "electron-alternative",
+    "hermes-agent"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-23T07:54:20Z",
+   "pushed_at": "2026-12-27T11:58:20Z",
+   "scout": "skills",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 54,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-16T01:29:05.948570+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "pmndre/pine",
+   "owner": "pmndre",
+   "name": "pine",
+   "url": "https://github.com/pmndre/pine",
+   "description": "a reactive harness for agents",
+   "stars": 888,
+   "topics": [],
+   "license": "MIT",
+   "created_at": "2026-11-10T23:18:48Z",
+   "pushed_at": "2026-12-27T11:44:30Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "8 skills with a valid SKILL.md (e.g. .agents/skills/pine-driver/SKILL.md)"
+   ],
+   "score": 97,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "kubai087/kubai-icons",
+   "owner": "kubai087",
+   "name": "kubai-icons",
+   "url": "https://github.com/kubai087/kubai-icons",
+   "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
+   "stars": 2393,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "animated-icons",
+    "animation",
+    "claude",
+    "claude-skill",
+    "codex",
+    "design-system"
+   ],
+   "license": "NOASSERTION",
+   "created_at": "2026-11-03T09:52:39Z",
+   "pushed_at": "2026-12-27T11:51:02Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "3 skills with a valid SKILL.md (e.g. SKILL.md)"
+   ],
+   "score": 100,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "pqthangv/AutoInternshipClaude",
+   "owner": "pqthangv",
+   "name": "AutoInternshipClaude",
+   "url": "https://github.com/pqthangv/AutoInternshipClaude",
+   "description": "Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications in 4 days.",
+   "stars": 462,
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "autofill",
+    "automation",
+    "chatgpt",
+    "chrome-extension",
+    "claude",
+    "claude-code"
+   ],
+   "license": "MIT",
+   "created_at": "2026-10-30T08:35:21Z",
+   "pushed_at": "2026-12-27T10:57:48Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. internship-application/SKILL.md)"
+   ],
+   "score": 95,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-11-11T06:30:02.613932+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "timoncool/google-ai-mode-mcp",
+   "owner": "timoncool",
+   "name": "google-ai-mode-mcp",
+   "url": "https://github.com/timoncool/google-ai-mode-mcp",
+   "description": "Google AI Mode for Claude and any MCP client: cited AI answers from your own browser in ~3 s, no tabs, no API keys",
+   "stars": 31,
+   "topics": [
+    "ai-mode",
+    "ai-search",
+    "chrome-extension",
+    "claude",
+    "google",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-07T12:46:13Z",
+   "pushed_at": "2026-12-27T10:21:45Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/google-ai-mode/SKILL.md)"
+   ],
+   "score": 89,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Derrors/iphone-control",
+   "owner": "Derrors",
+   "name": "iphone-control",
+   "url": "https://github.com/Derrors/iphone-control",
+   "description": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.",
+   "stars": 800,
+   "topics": [
+    "ai-agent",
+    "automation",
+    "claude",
+    "claude-code",
+    "codex",
+    "computer-use",
+    "gui-agent",
+    "ios"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-01T15:37:29Z",
+   "pushed_at": "2026-12-27T11:20:22Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/iphone-control/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 97,
+   "category": "MCP Servers",
+   "first_scouted": "2026-11-07T06:22:09.950361+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "dilmithjone/ninjaone-mcp-katalan",
+   "owner": "dilmithjone",
+   "name": "ninjaone-mcp-katalan",
+   "url": "https://github.com/dilmithjone/ninjaone-mcp-katalan",
+   "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
+   "stars": 132,
+   "topics": [
+    "ai-agents",
+    "ai-for-msp",
+    "autotask",
+    "backup",
+    "claude-code",
+    "claude-mcp",
+    "claude-plugin",
+    "claude-skills"
+   ],
+   "license": null,
+   "created_at": "2026-12-25T15:52:11Z",
+   "pushed_at": "2026-12-27T10:58:00Z",
+   "scout": "skills",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": false,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 42,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "poyrazavsever/copy-any-ui",
+   "owner": "poyrazavsever",
+   "name": "copy-any-ui",
+   "url": "https://github.com/poyrazavsever/copy-any-ui",
+   "description": "Copy any design into your app: 301 website blocks and 90 themes, for shadcn/ui, Tailwind, daisyUI, MUI, Mantine, Bootstrap and more. One command, written in Rust.",
+   "stars": 136,
+   "topics": [
+    "agent-skills",
+    "cli",
+    "daisyui",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "landing-page",
+    "mui"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-18T18:08:35Z",
+   "pushed_at": "2026-12-27T12:00:46Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "4 skills with a valid SKILL.md (e.g. skills/copy-any-ui-brand/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 92,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "xiaoming728/mstack",
+   "owner": "xiaoming728",
+   "name": "mstack",
+   "url": "https://github.com/xiaoming728/mstack",
+   "description": "23 agent skills that take an idea to a PR ready to merge: think, spec, build, verify, ship. For Claude Code, Codex and Cursor. \u4ece\u60f3\u6cd5\u5230\u7b49\u4f60\u5408\u5e76\u7684 PR",
+   "stars": 15,
+   "topics": [
+    "agent-skills",
+    "agentskills",
+    "ai-agents",
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-24T12:50:35Z",
+   "pushed_at": "2026-12-27T11:25:16Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "23 skills with a valid SKILL.md (e.g. skills/arena/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 87,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "ybouane/melon",
+   "owner": "ybouane",
+   "name": "melon",
+   "url": "https://github.com/ybouane/melon",
+   "description": "The browser where every project is its own world. Real Chromium, MV2 & MV3 extensions, Claude & Codex agents, local or over SSH. macOS/Windows/Linux/iOS/iPadOS.",
+   "stars": 232,
+   "topics": [
+    "arc-browser",
+    "ardia",
+    "browser",
+    "browser-agent",
+    "browser-tools",
+    "browser-use",
+    "claude",
+    "claude-code"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-11-30T16:01:52Z",
+   "pushed_at": "2026-12-27T03:52:34Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. .claude/skills/updating-chromium/SKILL.md)"
+   ],
+   "score": 94,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "reorx/vibench",
+   "owner": "reorx",
+   "name": "vibench",
+   "url": "https://github.com/reorx/vibench",
+   "description": "Superchange your agentic coding workflow.",
+   "stars": 35,
+   "topics": [],
+   "license": "NOASSERTION",
+   "created_at": "2026-12-17T10:05:14Z",
+   "pushed_at": "2026-12-27T03:55:36Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. kb/refs/worktrunk/agent/skills/worktrunk/SKILL.md)"
+   ],
+   "score": 89,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "gosuda/The-Dalcom-Skills",
+   "owner": "gosuda",
+   "name": "The-Dalcom-Skills",
+   "url": "https://github.com/gosuda/The-Dalcom-Skills",
+   "description": "An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.",
+   "stars": 945,
+   "topics": [
+    "agentic-engineering",
+    "agy-plugin",
+    "agy-skill",
+    "antigravity-plugin",
+    "antigravity-skill",
+    "claude-code-plugin",
+    "claude-code-skills",
+    "claude-skills"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-10-28T02:56:15Z",
+   "pushed_at": "2026-12-27T01:52:41Z",
+   "scout": "skills",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "322 skills with a valid SKILL.md (e.g. plugins/dstack-code/skills/ast-grep/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 97,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "erkamyaman/unslop-anything",
+   "owner": "erkamyaman",
+   "name": "unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+   "stars": 5299,
+   "topics": [
+    "accessibility",
+    "agent-skills",
+    "agent-skills-tools",
+    "agents",
+    "agentskills",
+    "ai-slop",
+    "claude",
+    "claude-code"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-09T19:42:33Z",
+   "pushed_at": "2026-12-27T10:26:15Z",
+   "scout": "skills",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "36 skills with a valid SKILL.md (e.g. rust/app-cases/install-dir.out/skills-out/unslop-anything/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 100,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-11-23T06:42:41.652984+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "j3lte/dutch-data",
+   "owner": "j3lte",
+   "name": "dutch-data",
+   "url": "https://github.com/j3lte/dutch-data",
+   "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+   "stars": 141,
+   "topics": [
+    "claude",
+    "claude-skills",
+    "dutch",
+    "government-data",
+    "mcp",
+    "model-context-protocol",
+    "netherlands",
+    "open-data"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-17T16:07:46Z",
+   "pushed_at": "2026-12-27T10:37:06Z",
+   "scout": "skills",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "28 skills with a valid SKILL.md (e.g. skills/algoritmeregister/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 92,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-23T12:37:19.388345+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Heyvhuang/copybook-skills",
+   "owner": "Heyvhuang",
+   "name": "copybook-skills",
+   "url": "https://github.com/Heyvhuang/copybook-skills",
+   "description": "Prompts, rules and skills for coding agents, as one plugin for Claude Code and Codex.",
+   "stars": 161,
+   "topics": [
+    "agent-skills",
+    "agents-md",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-md",
+    "claude-skills",
+    "code-review",
+    "codex"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-14T19:27:26Z",
+   "pushed_at": "2026-12-27T10:02:17Z",
+   "scout": "skills",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "78 skills with a valid SKILL.md (e.g. .agents/plugins/copybook-zh/skills/copybook/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 93,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "jyjyxt/awesome-agent-extensions",
+   "owner": "jyjyxt",
+   "name": "awesome-agent-extensions",
+   "url": "https://github.com/jyjyxt/awesome-agent-extensions",
+   "description": "Curated cross-platform directory of Claude Code plugins, Agent Skills, MCP servers, subagents, and extension tools for AI coding workflows.",
+   "stars": 21,
+   "topics": [
+    "agent-skills",
+    "agent-workflows",
+    "ai-agents",
+    "ai-coding",
+    "awesome-list",
+    "claude-code",
+    "claude-plugins",
+    "claude-skills"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-26T02:41:42Z",
+   "pushed_at": "2026-12-27T08:33:37Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp"
+   ],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "depends on an MCP SDK"
+   ],
+   "score": 88,
+   "category": "MCP Servers",
+   "first_scouted": "2026-11-30T17:21:29.972484+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "catex-lab/opc-agent",
+   "owner": "catex-lab",
+   "name": "opc-agent",
+   "url": "https://github.com/catex-lab/opc-agent",
+   "description": "\u628a\u672c\u673a\u88c5\u597d\u7684\u591a\u4e2a AI Agent CLI \u6536\u8fdb\u4e00\u4e2a IM \u754c\u9762\uff1a\u5355\u804a\u3001\u62c9\u7fa4\u3001\u6309\u4eba\u5206\u6d3e\u4efb\u52a1\u3002Electron + TypeScript \u684c\u9762\u5e94\u7528\uff0c\u652f\u6301 Claude Code / Codex \u7b49\u5341\u4f59\u79cd Agent\u3002",
+   "stars": 73,
+   "topics": [
+    "agents",
+    "ai",
+    "antigravity-cli",
+    "claude-code",
+    "codex",
+    "cursor",
+    "deepseek-harness",
+    "devin-cli"
+   ],
+   "license": "MIT",
+   "created_at": "2026-10-31T15:41:57Z",
+   "pushed_at": "2026-12-27T10:25:42Z",
+   "scout": "repos",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 51,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "agentes-chat/agentes-chat",
+   "owner": "agentes-chat",
+   "name": "agentes-chat",
+   "url": "https://github.com/agentes-chat/agentes-chat",
+   "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGP",
+   "stars": 2476,
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "browser-automation",
+    "chat",
+    "claude",
+    "claude-code",
+    "codex",
+    "collaboration"
+   ],
+   "license": "AGPL-3.0",
+   "created_at": "2026-11-09T00:50:28Z",
+   "pushed_at": "2026-12-27T12:00:01Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "8 skills with a valid SKILL.md (e.g. .claude/skills/ui-polish/SKILL.md)"
+   ],
+   "score": 100,
+   "category": "MCP Servers",
+   "first_scouted": "2026-11-12T06:33:53.194242+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "omnimux-ai/omnimux-client",
+   "owner": "omnimux-ai",
+   "name": "omnimux-client",
+   "url": "https://github.com/omnimux-ai/omnimux-client",
+   "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). \u5f00\u6e90\u672c\u5730 AI \u7535\u5546\u5e26\u8d27\u4e0e UGC \u77ed\u89c6\u9891\u5de5\u4f5c\u53f0\uff0c\u96c6\u6210\u6570\u5b57\u4eba\u8d44\u4ea7\u5e93\u3001\u7075\u611f\u62c6\u89e3\u3001\u65e0\u9650\u591a\u6a21\u6001\u753b\u5e03\u4e0e\u591a\u8f68\u526a\u8f91\u3002",
+   "stars": 187,
+   "topics": [
+    "ad-creative",
+    "agent-skills",
+    "ai-agents",
+    "ai-marketing",
+    "ai-video",
+    "ai-video-generator",
+    "content-creation",
+    "deepseek-harness"
+   ],
+   "license": "AGPL-3.0",
+   "created_at": "2026-11-13T08:08:11Z",
+   "pushed_at": "2026-12-27T12:00:04Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "62 skills with a valid SKILL.md (e.g. plugins/plugins/omnimux-clip/skills/clip-craft/SKILL.md)"
+   ],
+   "score": 93,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-11-25T06:28:50.165709+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "mcncarl/yichen-research-skill",
+   "owner": "mcncarl",
+   "name": "yichen-research-skill",
+   "url": "https://github.com/mcncarl/yichen-research-skill",
+   "description": "\u8c03\u7814 Skill\uff1a\u53bb\u5c0f\u7ea2\u4e66\u3001\u6296\u97f3\u7b49 16 \u4e2a\u5e73\u53f0\u627e\u771f\u5b9e\u8bc4\u8bba\uff0c\u505a\u7ade\u54c1\u5206\u6790\u3001\u9009\u9898\u548c\u8206\u60c5\u3002Open-source research Skill for Claude Code and Codex. Give it a topic, brand, company or account. It finds real posts and comments on 16 social platforms, looks up market data such as prices and financial reports, and writes a report that links to the origin",
+   "stars": 260,
+   "topics": [
+    "agent-skills",
+    "bilibili",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "competitor-analysis",
+    "deep-research"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-11T04:12:16Z",
+   "pushed_at": "2026-12-26T17:28:05Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/yichen-research/SKILL.md)"
+   ],
+   "score": 94,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "phatnguyen16/stackbook",
+   "owner": "phatnguyen16",
+   "name": "stackbook",
+   "url": "https://github.com/phatnguyen16/stackbook",
+   "description": "See every AI skill you have installed, find new skills, plugins and mods, and watch how each one works. For Claude Code, Codex, Cursor and more.",
+   "stars": 15,
+   "topics": [
+    "agent-skills",
+    "ai-skills",
+    "claude-code",
+    "claude-plugin",
+    "codex"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-05T16:38:53Z",
+   "pushed_at": "2026-12-27T05:33:01Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. skills/skill-popup/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 87,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "malmhq/malm",
+   "owner": "malmhq",
+   "name": "malm",
+   "url": "https://github.com/malmhq/malm",
+   "description": "Open-source evals: watch Claude Code, Codex and OpenCode use your CLI or MCP server",
+   "stars": 22,
+   "topics": [
+    "agent-experience",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "evals",
+    "llm-evaluation",
+    "mcp"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-06T14:09:30Z",
+   "pushed_at": "2026-12-27T06:53:37Z",
+   "scout": "repos",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "12 skills with a valid SKILL.md (e.g. apps/cli/skills/malm-design-eval/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 88,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "erkamyaman/safe-anything",
+   "owner": "erkamyaman",
+   "name": "safe-anything",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+   "stars": 1377,
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "cursor",
+    "devsecops",
+    "mcp",
+    "osv"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-22T16:44:10Z",
+   "pushed_at": "2026-12-27T08:29:28Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 98,
+   "category": "MCP Servers",
+   "first_scouted": "2026-11-24T06:27:20.234936+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "zdenekdvorak-linki/kalky",
+   "owner": "zdenekdvorak-linki",
+   "name": "kalky",
+   "url": "https://github.com/zdenekdvorak-linki/kalky",
+   "description": "Kalky z angli\u010dtiny, bohemizmy a AI obraty v \u010desk\u00e9m a slovensk\u00e9m textu. Skill a plugin pro agenty.",
+   "stars": 19,
+   "topics": [
+    "agent-skills",
+    "ai-writing",
+    "calques",
+    "claude-code-plugin",
+    "czech",
+    "slovak"
+   ],
+   "license": "MIT",
+   "created_at": "2026-10-29T17:17:25Z",
+   "pushed_at": "2026-12-27T10:10:07Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/kalky/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 87,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-24T12:44:43.879018+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "govard108/awesome-rattle",
+   "owner": "govard108",
+   "name": "awesome-rattle",
+   "url": "https://github.com/govard108/awesome-rattle",
+   "description": "\ud83d\ude0e Curated list of projects, libraries, tools and learning resources for Rattle, Anthropic's verified systems programming language, and the AnTT proof assistant",
+   "stars": 13,
+   "topics": [
+    "anthropic",
+    "antt",
+    "awesome",
+    "awesome-list",
+    "formal-verification",
+    "list",
+    "programming-language",
+    "proof-assistant"
+   ],
+   "license": "CC0-1.0",
+   "created_at": "2026-12-20T17:06:52Z",
+   "pushed_at": "2026-12-27T11:12:25Z",
+   "scout": "plugins",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 46,
+   "category": "Prompts & Guides",
+   "first_scouted": "2026-12-24T12:44:43.879018+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "nexu-io/opentv",
+   "owner": "nexu-io",
+   "name": "opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
+   "stars": 2675,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "deepseek-harness",
+    "dramabox"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-14T16:35:31Z",
+   "pushed_at": "2026-12-27T11:58:08Z",
+   "scout": "skills",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "26 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 100,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-17T11:52:36.038009+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Pivxel/Pivxel",
+   "owner": "Pivxel",
+   "name": "Pivxel",
+   "url": "https://github.com/Pivxel/Pivxel",
+   "description": "Aseprite for Claude: a pixel-art editor where Claude draws real, grid-exact pixel art over MCP, live in a desktop app you can draw in too. Rust + wgpu.",
+   "stars": 34,
+   "topics": [
+    "claude",
+    "claude-agent",
+    "claude-ai",
+    "claude-code",
+    "claude-desktop",
+    "claude-plugin",
+    "claude-skill",
+    "pixel-art"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-03T21:23:48Z",
+   "pushed_at": "2026-12-26T22:26:38Z",
+   "scout": "plugins",
+   "kinds": [
+    "mcp"
+   ],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "depends on an MCP SDK"
+   ],
+   "score": 89,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "svetlovtech/capsa",
+   "owner": "svetlovtech",
+   "name": "capsa",
+   "url": "https://github.com/svetlovtech/capsa",
+   "description": "Personal memory and knowledge base for AI agents \u2014 one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop \u2014 the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hos",
+   "stars": 49,
+   "topics": [
+    "agent-memory",
+    "ai-agents",
+    "bm25",
+    "claude-code",
+    "embeddings",
+    "go",
+    "golang",
+    "knowledge-base"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-02T21:16:18Z",
+   "pushed_at": "2026-12-27T11:48:53Z",
+   "scout": "plugins",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "4 skills with a valid SKILL.md (e.g. skills/capsa-checkpoint/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 90,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Path-of-Agents/pob4agents",
+   "owner": "Path-of-Agents",
+   "name": "pob4agents",
+   "url": "https://github.com/Path-of-Agents/pob4agents",
+   "description": "Path of Building for AI agents \u2014 import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade & crafting. \u4e13\u4e3a AI \u6253\u9020\u7684\u6d41\u653e\u4e4b\u8def PoB \u5de5\u5177",
+   "stars": 509,
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "path-of-building",
+    "path-of-exile",
+    "path-of-exile-2",
+    "pob",
+    "pob-mcp"
+   ],
+   "license": "GPL-3.0",
+   "created_at": "2026-11-12T12:23:09Z",
+   "pushed_at": "2026-12-27T11:57:11Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. poe1/cli/src/pob_cli/skill/SKILL.md)"
+   ],
+   "score": 96,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-21T13:28:11.264136+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "omerdeb/computer-use-linux",
+   "owner": "omerdeb",
+   "name": "computer-use-linux",
+   "url": "https://github.com/omerdeb/computer-use-linux",
+   "description": "Open-source Computer Use MCP server & CLI for AI agents (Claude Code, Cursor, Codex). Fast AT-SPI/UIA/AX desktop control, 0.1s screenshots & live terminals \u2014 local alternative to Anthropic Computer Use & PyAutoGUI.",
+   "stars": 23,
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "cli",
+    "computer-use",
+    "cursor",
+    "desktop-automation",
+    "gnome"
+   ],
+   "license": "MIT",
+   "created_at": "2026-10-29T19:19:40Z",
+   "pushed_at": "2026-12-27T10:25:55Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp",
+    "plugin"
+   ],
+   "checks": {
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 88,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-21T13:28:11.264136+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "thebodytheory01-commits/final-round-ai-desktop",
+   "owner": "thebodytheory01-commits",
+   "name": "final-round-ai-desktop",
+   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+   "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
+   "stars": 165,
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "claude-code",
+    "claude-skills",
+    "cluely",
+    "cluely-alternative"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-26T21:37:37Z",
+   "pushed_at": "2026-12-27T09:36:28Z",
+   "scout": "skills",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 53,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-11-28T14:28:40.480198+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "shihaanhussain/odysseus",
+   "owner": "shihaanhussain",
+   "name": "odysseus",
+   "url": "https://github.com/shihaanhussain/odysseus",
+   "description": "5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
+   "stars": 116,
+   "topics": [
+    "ai-art",
+    "ai-video",
+    "animation",
+    "animation-styles",
+    "art-styles",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skill"
+   ],
+   "license": "NOASSERTION",
+   "created_at": "2026-12-03T03:53:33Z",
+   "pushed_at": "2026-12-27T08:45:27Z",
+   "scout": "skills",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "7 skills with a valid SKILL.md (e.g. fallback/3.15.1/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 92,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "zheznanohana/nekodrop",
+   "owner": "zheznanohana",
+   "name": "nekodrop",
+   "url": "https://github.com/zheznanohana/nekodrop",
+   "description": "One radio, two worlds, never offline \u2014 native AirDrop on Windows over the Wi-Fi card already inside your laptop. \uff5c \u4e00\u5757\u7f51\u5361\uff0c\u4e24\u4e2a\u4e16\u754c\uff0c\u6c38\u4e0d\u6389\u7ebf \u2014 \u7528\u7b14\u8bb0\u672c\u81ea\u5e26\u65e0\u7ebf\u7f51\u5361\u5728 Windows \u4e0a\u539f\u751f\u6536\u53d1 AirDrop\uff0cWi-Fi \u7167\u5e38\u4e0a\u7f51\uff0c\u65e0\u9700\u5916\u63a5\u7f51\u5361\u3001\u865a\u62df\u673a\u6216 Mac\u3002",
+   "stars": 5697,
+   "topics": [
+    "airdrop",
+    "awdl",
+    "cpp20",
+    "file-sharing",
+    "gpui",
+    "iwlwifi",
+    "mcp",
+    "quick-share"
+   ],
+   "license": "GPL-2.0",
+   "created_at": "2026-11-17T00:12:03Z",
+   "pushed_at": "2026-12-27T11:57:27Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "16 skills with a valid SKILL.md (e.g. .agents/skills/add-wifi-card/SKILL.md)"
+   ],
+   "score": 100,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Mars-CRM-Agent/OpenSkydive",
+   "owner": "Mars-CRM-Agent",
+   "name": "OpenSkydive",
+   "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+   "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+   "stars": 376,
+   "topics": [
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "computer-use",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "windows"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-15T12:05:46Z",
+   "pushed_at": "2026-12-27T11:50:36Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. skills/christmas-tree/SKILL.md)",
+    "depends on an MCP SDK"
+   ],
+   "score": 95,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "wasabihu/sessfork",
+   "owner": "wasabihu",
+   "name": "sessfork",
+   "url": "https://github.com/wasabihu/sessfork",
+   "description": "Drop-in Rust browser MCP for Claude Code & Cursor \u2014 85% fewer tokens & 90% less RAM than Playwright MCP, plus zero-focus-theft Chrome session forking.",
+   "stars": 46,
+   "topics": [
+    "ai-agent",
+    "antigravity",
+    "browser-automation",
+    "cdp",
+    "chrome",
+    "chrome-devtools",
+    "claude-code",
+    "cookies"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-18T13:40:14Z",
+   "pushed_at": "2026-12-27T09:23:01Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "4 skills with a valid SKILL.md (e.g. examples/openclaw-triage-desk/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 90,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "boraiks/illustrate",
+   "owner": "boraiks",
+   "name": "illustrate",
+   "url": "https://github.com/boraiks/illustrate",
+   "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
+   "stars": 168,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "explainer",
+    "illustration",
+    "interactive",
+    "threejs"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-23T07:22:47Z",
+   "pushed_at": "2026-12-27T10:51:48Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. SKILL.md)"
+   ],
+   "score": 93,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "Popcornnnnnnnn/chatvault-mcp",
+   "owner": "Popcornnnnnnnn",
+   "name": "chatvault-mcp",
+   "url": "https://github.com/Popcornnnnnnnn/chatvault-mcp",
+   "description": "ChatVault MCP: on-device chat archive, SQLCipher 4 decryption, and retrieval MCP for Desktop Chat 4.x on macOS & Windows with sync, hybrid search, multi-account isolation, and guarded send.",
+   "stars": 106,
+   "topics": [
+    "ai-agent",
+    "chat-archive",
+    "chatvault",
+    "claude",
+    "desktop-chat",
+    "fastmcp",
+    "local-ai",
+    "macos"
+   ],
+   "license": "GPL-3.0",
+   "created_at": "2026-11-17T01:40:46Z",
+   "pushed_at": "2026-12-27T11:51:45Z",
+   "scout": "skills",
+   "kinds": [
+    "mcp",
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "5 skills with a valid SKILL.md (e.g. .agents/skills/verify-chatvault-mcp/SKILL.md)",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK"
+   ],
+   "score": 92,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "bikinmotion/bloodmotion",
+   "owner": "bikinmotion",
+   "name": "bloodmotion",
+   "url": "https://github.com/bikinmotion/bloodmotion",
+   "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+   "stars": 106,
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "css-animations",
+    "gsap",
+    "h264",
+    "html-to-video",
+    "hyperframes"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-26T07:11:59Z",
+   "pushed_at": "2026-12-27T11:57:07Z",
+   "scout": "skills",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. skills/bloodmotion/SKILL.md)"
+   ],
+   "score": 92,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "georgwinter89-cloud/wave-factory",
+   "owner": "georgwinter89-cloud",
+   "name": "wave-factory",
+   "url": "https://github.com/georgwinter89-cloud/wave-factory",
+   "description": "Claude Code plugin that builds Rust projects with waves of parallel agents that check each other. With a live view in the browser. You decide what is merged.",
+   "stars": 83,
+   "topics": [
+    "ai-agents",
+    "cargo",
+    "claude-code",
+    "claude-code-plugin",
+    "code-review",
+    "developer-tools",
+    "linux",
+    "multi-agent"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-22T17:55:09Z",
+   "pushed_at": "2026-12-27T11:05:16Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "7 skills with a valid SKILL.md (e.g. plugin/skills/accept/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 91,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "engenheirodevideo/get-brolls",
+   "owner": "engenheirodevideo",
+   "name": "get-brolls",
+   "url": "https://github.com/engenheirodevideo/get-brolls",
+   "description": "AI video editing tool for AI agents (Claude Code, Codex, Gemini CLI and more). Finds the exact B-roll for each line of your script, with credits, storyboard approval, and organized projects and clients. Works with any video editor. By Bruno Moreira (@zbrunomoreira)",
+   "stars": 55,
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-video-editing",
+    "b-roll",
+    "broll",
+    "claude-code",
+    "claude-skills"
+   ],
+   "license": "AGPL-3.0",
+   "created_at": "2026-11-15T18:24:13Z",
+   "pushed_at": "2026-12-27T11:48:32Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 90,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "marginsystems/threejs-game-rendering",
+   "owner": "marginsystems",
+   "name": "threejs-game-rendering",
+   "url": "https://github.com/marginsystems/threejs-game-rendering",
+   "description": "12 Three.js game development skills for Claude Code, Codex and Cursor. Learn from real browser games with examples of rendering, animation, physics, multiplayer and debugging.",
+   "stars": 42,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "blender",
+    "browser-game",
+    "character-animation",
+    "claude-code",
+    "claude-code-plugin",
+    "codex"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-21T18:24:54Z",
+   "pushed_at": "2026-12-27T10:43:45Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "14 skills with a valid SKILL.md (e.g. skills/threejs-asset-loading/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 89,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "farilyaz/ahenobarbus",
+   "owner": "farilyaz",
+   "name": "ahenobarbus",
+   "url": "https://github.com/farilyaz/ahenobarbus",
+   "description": "Load balancer for AI agents on Mac and Windows. Heavy builds and tests of Claude Code, Codex and other coding agents take turns, so your computer does not freeze. On Mac it also slows or pauses jobs when it gets hot or memory runs out. Windows is an early experiment.",
+   "stars": 17,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "apple-silicon",
+    "claude-code",
+    "claude-code-plugin",
+    "cli",
+    "codex",
+    "codex-cli"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-22T15:37:27Z",
+   "pushed_at": "2026-12-27T09:21:51Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. plugin/skills/busy-mac/SKILL.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 87,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "ohmgh/polyagent",
+   "owner": "ohmgh",
+   "name": "polyagent",
+   "url": "https://github.com/ohmgh/polyagent",
+   "description": "Lightweight multi-model orchestration for agents.",
+   "stars": 15,
+   "topics": [
+    "agent-skills",
+    "agy-plugin",
+    "agy-skill",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "claude-code-plugin",
+    "codex"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-23T09:32:23Z",
+   "pushed_at": "2026-12-27T08:48:02Z",
+   "scout": "plugins",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. plugins/polyagent/skills/polyagent/SKILL.md)"
+   ],
+   "score": 87,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "ychampion/ystack",
+   "owner": "ychampion",
+   "name": "ystack",
+   "url": "https://github.com/ychampion/ystack",
+   "description": "The power-user stack for AI coding agents: mods, skills, subagents and setup for Claude Code, Codex and OpenCode. Your rules enforced as code, not hoped for in a prompt; long sessions that stay fast and cheap. One-line install, growing every week.",
+   "stars": 14,
+   "topics": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-code-hooks"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-06T00:16:28Z",
+   "pushed_at": "2026-12-27T11:50:18Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "62 skills with a valid SKILL.md (e.g. claude/plugins/self-learning/commands/update-skill.md)",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 87,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "gsemet/chantier",
+   "owner": "gsemet",
+   "name": "chantier",
+   "url": "https://github.com/gsemet/chantier",
+   "description": "The construction site for your Software Factory",
+   "stars": 13,
+   "topics": [],
+   "license": "MIT",
+   "created_at": "2026-11-01T09:50:52Z",
+   "pushed_at": "2026-12-27T11:27:46Z",
+   "scout": "plugins",
+   "kinds": [
+    "plugin"
+   ],
+   "checks": {
+    "skill_manifest": false,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "SKILL.md found but its frontmatter lacks a name or a real description",
+    "valid .claude-plugin/marketplace.json"
+   ],
+   "score": 71,
+   "category": "Other",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "worklyn-ai/worklyn",
+   "owner": "worklyn-ai",
+   "name": "worklyn",
+   "url": "https://github.com/worklyn-ai/worklyn",
+   "description": "Open-source platform for supervised AI software teams: agents plan, build and review; your team approves.",
+   "stars": 13,
+   "topics": [
+    "ai",
+    "ai-agents",
+    "automation",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "gemini",
+    "open-source"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-10T07:50:03Z",
+   "pushed_at": "2026-12-27T11:17:11Z",
+   "scout": "plugins",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 46,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "kirito1207/claudia-pet",
+   "owner": "kirito1207",
+   "name": "claudia-pet",
+   "url": "https://github.com/kirito1207/claudia-pet",
+   "description": "claudia-pet\uff1aClaude \u7684\u684c\u5ba0\uff0cWindows \u548c Linux \u90fd\u80fd\u7528\u3002\u5f85\u5728\u684c\u9762\u4e0a\uff0c\u6216\u8d34\u5728 Claude \u684c\u9762\u7aef\u7684\u7a97\u53e3\u91cc\uff0c\u8ddf\u7740 Claude Code \u5e72\u6d3b\u3002\u57fa\u4e8e CrossPet\uff0c\u53c2\u8003 dsh-pet\u3002\u975e\u5b98\u65b9\u540c\u4eba\u9879\u76ee\u3002",
+   "stars": 105,
+   "topics": [],
+   "license": "NOASSERTION",
+   "created_at": "2026-11-04T12:51:12Z",
+   "pushed_at": "2026-12-27T11:59:53Z",
+   "scout": "repos",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 52,
+   "category": "Other",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "gouzikit/loop",
+   "owner": "gouzikit",
+   "name": "loop",
+   "url": "https://github.com/gouzikit/loop",
+   "description": "Loop (\u56de\u73af): Multi-account AI coding orchestrator, quota rotation & cross-device control console for Claude Code, Codex & Antigravity.",
+   "stars": 88,
+   "topics": [
+    "ai-coding",
+    "antigravity",
+    "automation",
+    "claude-code",
+    "codex",
+    "cross-device",
+    "devtools",
+    "multi-account"
+   ],
+   "license": "Apache-2.0",
+   "created_at": "2026-12-20T06:41:26Z",
+   "pushed_at": "2026-12-27T11:55:29Z",
+   "scout": "repos",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 51,
+   "category": "Dev Tools & CLI",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "QuoteMem/QuoteMem",
+   "owner": "QuoteMem",
+   "name": "QuoteMem",
+   "url": "https://github.com/QuoteMem/QuoteMem",
+   "description": "QuoteMem: open-source long-term memory for AI agents, as a local MCP server. Every memory keeps the exact quote it came from, updates keep the old version, and a forget stays forgotten. Works with Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, Cline, goose, OpenClaw, DSH and any MCP client. M",
+   "stars": 83,
+   "topics": [
+    "agent-memory",
+    "ai-agents",
+    "auditability",
+    "claude-code",
+    "codex",
+    "cursor",
+    "deepseek-harness",
+    "dsh-plugin"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-19T14:36:51Z",
+   "pushed_at": "2026-12-27T04:41:49Z",
+   "scout": "repos",
+   "kinds": [
+    "agent",
+    "mcp",
+    "plugin"
+   ],
+   "checks": {
+    "skill_manifest": false,
+    "plugin_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "SKILL.md found but its frontmatter lacks a name or a real description",
+    "valid .claude-plugin/marketplace.json",
+    "depends on an MCP SDK",
+    "uses the Anthropic / Claude Agent SDK"
+   ],
+   "score": 76,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "mopilot-ai/mopilot",
+   "owner": "mopilot-ai",
+   "name": "mopilot",
+   "url": "https://github.com/mopilot-ai/mopilot",
+   "description": "MoPilot source edition",
+   "stars": 60,
+   "topics": [],
+   "license": "Apache-2.0",
+   "created_at": "2026-11-23T08:59:42Z",
+   "pushed_at": "2026-12-27T08:24:36Z",
+   "scout": "repos",
+   "kinds": [
+    "agent",
+    "mcp",
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "9 skills with a valid SKILL.md (e.g. .agents/skills/fix-bug/SKILL.md)",
+    "depends on an MCP SDK",
+    "uses the Anthropic / Claude Agent SDK"
+   ],
+   "score": 90,
+   "category": "Other",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "gvbytes/BlueSki",
+   "owner": "gvbytes",
+   "name": "BlueSki",
+   "url": "https://github.com/gvbytes/BlueSki",
+   "description": "Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.",
+   "stars": 45,
+   "topics": [
+    "antigravity",
+    "antigravity-ai",
+    "antigravity-cli",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "codex",
+    "codex-cli"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-17T16:11:13Z",
+   "pushed_at": "2026-12-27T11:56:01Z",
+   "scout": "repos",
+   "kinds": [],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [],
+   "score": 49,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "sujalmallick/pqc-migration-skill",
+   "owner": "sujalmallick",
+   "name": "pqc-migration-skill",
+   "url": "https://github.com/sujalmallick/pqc-migration-skill",
+   "description": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
+   "stars": 39,
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "agentic-ai",
+    "antigravity",
+    "claude-code",
+    "cryptography",
+    "cursor",
+    "kyber"
+   ],
+   "license": "MIT",
+   "created_at": "2026-12-06T14:32:44Z",
+   "pushed_at": "2026-12-27T11:57:39Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "1 skill with a valid SKILL.md (e.g. pqc-migration/SKILL.md)"
+   ],
+   "score": 89,
+   "category": "Skills & Plugins",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "AryanPatelx/free-model-aggregator",
+   "owner": "AryanPatelx",
+   "name": "free-model-aggregator",
+   "url": "https://github.com/AryanPatelx/free-model-aggregator",
+   "description": "Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter :free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory.",
+   "stars": 33,
+   "topics": [
+    "ai-tools",
+    "anthropic-proxy",
+    "claude-code",
+    "cline",
+    "cursor",
+    "failover",
+    "free-llm",
+    "gemini-api"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-14T08:21:55Z",
+   "pushed_at": "2026-12-27T11:56:38Z",
+   "scout": "repos",
+   "kinds": [
+    "agent"
+   ],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "uses the Anthropic / Claude Agent SDK"
+   ],
+   "score": 89,
+   "category": "Dev Tools & CLI",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "littleshell112/MemDock",
+   "owner": "littleshell112",
+   "name": "MemDock",
+   "url": "https://github.com/littleshell112/MemDock",
+   "description": "Local-first Markdown memory for Claude Code, Cursor, Codex & Antigravity (MCP) \u2014 personal hub, people store, multi-source import, zero Docker, built-in secret scanner.",
+   "stars": 26,
+   "topics": [
+    "ai-agents",
+    "ai-memory",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "context-engineering",
+    "cursor",
+    "developer-tools"
+   ],
+   "license": "NOASSERTION",
+   "created_at": "2026-12-20T10:25:11Z",
+   "pushed_at": "2026-12-27T10:53:02Z",
+   "scout": "repos",
+   "kinds": [
+    "mcp"
+   ],
+   "checks": {
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "depends on an MCP SDK"
+   ],
+   "score": 88,
+   "category": "MCP Servers",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
+  },
+  {
+   "full_name": "y-times-y/ytimesy",
+   "owner": "y-times-y",
+   "name": "ytimesy",
+   "url": "https://github.com/y-times-y/ytimesy",
+   "description": "Open-source AI agent harness: a Super agent runs your team of coding agents, on your own machine or in the cloud. Control them remotely from any browser, with your own Claude, ChatGPT or Grok subscription. Don't like something in the app? Just ask it to change.",
+   "stars": 22,
+   "topics": [
+    "agent-harness",
+    "ai-agents",
+    "ai-software-engineer",
+    "cloud-agents",
+    "coding-agents",
+    "effect-ts",
+    "multi-agent",
+    "tanstack-start"
+   ],
+   "license": "MIT",
+   "created_at": "2026-11-17T23:47:25Z",
+   "pushed_at": "2026-12-27T06:20:48Z",
+   "scout": "repos",
+   "kinds": [
+    "skill"
+   ],
+   "checks": {
+    "skill_manifest": true,
+    "readme": true,
+    "licence": true,
+    "active": true,
+    "has_files": true
+   },
+   "notes": [
+    "2 skills with a valid SKILL.md (e.g. .agents/skills/no-snap-first-paint/SKILL.md)"
+   ],
+   "score": 88,
+   "category": "Agents & SDK",
+   "first_scouted": "2026-12-27T12:00:08.320947+00:00",
+   "demoed_at": "2026-12-27T12:00:08.320947+00:00"
   },
   {
    "full_name": "zhaoyang51/vpn-tizi-fanqiang",
@@ -147,246 +2921,6 @@
    "score": 56,
    "category": "Apps & UIs",
    "first_scouted": "2026-11-24T06:27:20.234936+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "dreamshiftdev/dreamshift",
-   "owner": "dreamshiftdev",
-   "name": "dreamshift",
-   "url": "https://github.com/dreamshiftdev/dreamshift",
-   "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-   "stars": 466,
-   "topics": [
-    "agents",
-    "ai-agent",
-    "ai-agents",
-    "android",
-    "anthropic",
-    "automation",
-    "background-agents",
-    "claude"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-03T22:49:52Z",
-   "pushed_at": "2026-12-26T11:53:22Z",
-   "scout": "repos",
-   "kinds": [
-    "agent",
-    "mcp",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. kit/coordinator/skills/subagents/SKILL.md)",
-    "depends on an MCP SDK",
-    "uses the Anthropic / Claude Agent SDK"
-   ],
-   "score": 96,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-19T10:57:59.162554+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "ThinkFlowLab/openSkydive",
-   "owner": "ThinkFlowLab",
-   "name": "openSkydive",
-   "url": "https://github.com/ThinkFlowLab/openSkydive",
-   "description": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
-   "stars": 391,
-   "topics": [
-    "ai-agent",
-    "claude",
-    "claude-code",
-    "codex",
-    "computer-use",
-    "desktop-agent",
-    "desktop-automation",
-    "gui-agent"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-15T21:38:45Z",
-   "pushed_at": "2026-12-26T11:54:27Z",
-   "scout": "repos",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 55,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "imagine-art/CreativeWorkshop-for-Agents",
-   "owner": "imagine-art",
-   "name": "CreativeWorkshop-for-Agents",
-   "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
-   "description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
-   "stars": 99,
-   "topics": [
-    "agent-tools",
-    "audio-processing",
-    "background-removal",
-    "claude-code",
-    "claude-code-skills",
-    "creative-tools",
-    "design-tools",
-    "fonts"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-18T07:55:31Z",
-   "pushed_at": "2026-12-26T11:49:44Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/creative-workshop/SKILL.md)"
-   ],
-   "score": 92,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-22T12:55:47.603962+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "krewbot-organization/LocalMuse",
-   "owner": "krewbot-organization",
-   "name": "LocalMuse",
-   "url": "https://github.com/krewbot-organization/LocalMuse",
-   "description": "Open-source Meta Muse alternative for Mac + iPhone. One-click supports the best local model for your Mac",
-   "stars": 37,
-   "topics": [
-    "ai-agent",
-    "ai-assistant",
-    "apple-silicon",
-    "browser-automation",
-    "claude",
-    "ios",
-    "llama-cpp",
-    "llm"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-06T00:02:24Z",
-   "pushed_at": "2026-12-26T09:40:47Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "3 skills with a valid SKILL.md (e.g. server/src/skills/builtin/krewbot-setup/SKILL.md)"
-   ],
-   "score": 89,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-14T23:15:38.627783+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "arpitpatel25/ReadAnyDoc",
-   "owner": "arpitpatel25",
-   "name": "ReadAnyDoc",
-   "url": "https://github.com/arpitpatel25/ReadAnyDoc",
-   "description": "ReadAnyDoc: open-source document parsing and intelligent document processing (IDP) for LLMs, a Reducto alternative. Parses PDFs, scans and forms into Markdown, tables and typed data with a citation for every value. Claude Haiku or any model. Python library, MCP server, Reducto-compatible API.",
-   "stars": 28,
-   "topics": [
-    "citations",
-    "claude",
-    "docling-alternative",
-    "document-ai",
-    "document-parser",
-    "document-parsing",
-    "intelligent-document-processing",
-    "invoice-parsing"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-14T16:48:58Z",
-   "pushed_at": "2026-12-26T11:48:26Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. plugins/readanydoc-skills/skills/read-documents/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 88,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-02T00:14:33.482011+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "imagine-art/skills",
-   "owner": "imagine-art",
-   "name": "skills",
-   "url": "https://github.com/imagine-art/skills",
-   "description": "Claude Code, Claude, Codex and Cursor plugin + skills for AI image, video, voiceover and SFX generation via the ImagineArt MCP.",
-   "stars": 36,
-   "topics": [
-    "agent-skills",
-    "ai-image-generation",
-    "ai-tools",
-    "ai-video-generation",
-    "claude-code",
-    "claude-plugin",
-    "claude-skills",
-    "codex"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-08T09:57:30Z",
-   "pushed_at": "2026-12-26T11:50:42Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin"
-   ],
-   "checks": {
-    "skill_manifest": false,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "SKILL.md found but its frontmatter lacks a name or a real description",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 74,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-24T12:44:43.879018+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
@@ -473,203 +3007,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "A79-ai/ampup-memory",
-   "owner": "A79-ai",
-   "name": "ampup-memory",
-   "url": "https://github.com/A79-ai/ampup-memory",
-   "description": "Open-source long-term memory for AI agents, stored in your own S3 bucket, Snowflake, Databricks or Google Cloud as Apache Iceberg tables, or on your laptop. Shared across agents with per-user permissions. Learns from past runs. Python, TypeScript, HTTP API, MCP, LangGraph, LlamaIndex, Claude Code.",
-   "stars": 73,
-   "topics": [
-    "agent-memory",
-    "ai-agents",
-    "ai-memory",
-    "apache-iceberg",
-    "claude-code",
-    "coding-agents",
-    "data-lake",
-    "langgraph"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-10T17:37:16Z",
-   "pushed_at": "2026-12-26T08:38:51Z",
-   "scout": "repos",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "8 skills with a valid SKILL.md (e.g. .claude/skills/aws-marketplace-e2e/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 91,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "hoanganh8389/open-silk",
-   "owner": "hoanganh8389",
-   "name": "open-silk",
-   "url": "https://github.com/hoanganh8389/open-silk",
-   "description": "Agent Less. Build More. The open-source Neuralese framework for AI-built, accounting-connected business software: less rebuilding, less rewriting, less rediscovery.",
-   "stars": 68,
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-native",
-    "business-apps",
-    "business-framework",
-    "claude-code",
-    "context-engineering",
-    "dual-trust"
-   ],
-   "license": "GPL-2.0",
-   "created_at": "2026-11-27T16:22:38Z",
-   "pushed_at": "2026-12-26T11:20:34Z",
-   "scout": "plugins",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/business-specification/SKILL.md)"
-   ],
-   "score": 91,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "caglarsu/ai-coders-library",
-   "owner": "caglarsu",
-   "name": "ai-coders-library",
-   "url": "https://github.com/caglarsu/ai-coders-library",
-   "description": "Curated AI skills, tools, and workflows built for AI-assisted developers. Drop this repo link into your AI agent and let it automatically discover, select, and configure exactly what your project needs.",
-   "stars": 104,
-   "topics": [
-    "ai-agents",
-    "ai-coding",
-    "ai-tools",
-    "awesome-list",
-    "claude-code",
-    "codex",
-    "llm",
-    "llms-txt"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-25T12:25:53Z",
-   "pushed_at": "2026-12-26T10:58:39Z",
-   "scout": "plugins",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 52,
-   "category": "MCP Servers",
-   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "Dankosik/cargo-modernize",
-   "owner": "Dankosik",
-   "name": "cargo-modernize",
-   "url": "https://github.com/Dankosik/cargo-modernize",
-   "description": "Version-accurate Rust modernization knowledge catalog, AI agent skill, and fast read-only workspace scanner (Rust 1.64-1.100)",
-   "stars": 22,
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "cargo",
-    "cargo-plugin",
-    "claude-code",
-    "claude-plugin",
-    "claude-skills",
-    "clippy"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-27T00:31:53Z",
-   "pushed_at": "2026-12-25T15:18:49Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin"
-   ],
-   "checks": {
-    "skill_manifest": false,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "SKILL.md found but its frontmatter lacks a name or a real description",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 73,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-03T05:31:12.692981+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "shifulegend/claude-ready",
-   "owner": "shifulegend",
-   "name": "claude-ready",
-   "url": "https://github.com/shifulegend/claude-ready",
-   "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-   "stars": 293,
-   "topics": [
-    "ai-agent",
-    "ai-agents",
-    "ai-coding",
-    "ai-engineering",
-    "ai-governance",
-    "ai-safety",
-    "ai-tools",
-    "claude-cod"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-28T20:31:38Z",
-   "pushed_at": "2026-12-26T11:52:08Z",
-   "scout": "skills",
-   "kinds": [
-    "plugin"
-   ],
-   "checks": {
-    "skill_manifest": false,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "SKILL.md found but its frontmatter lacks a name or a real description",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 79,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "hardikrana111h-spec/trade-stories-dsl",
    "owner": "hardikrana111h-spec",
    "name": "trade-stories-dsl",
@@ -736,47 +3073,6 @@
     "SKILL.md found but its frontmatter lacks a name or a real description"
    ],
    "score": 38,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "jeffzyliu/dofile",
-   "owner": "jeffzyliu",
-   "name": "dofile",
-   "url": "https://github.com/jeffzyliu/dofile",
-   "description": "Run Stata-syntax .do files without a Stata license: in your browser, on the command line, or from an AI agent over MCP. The browser editor needs no install and no account: the engine runs inside the page, on your own computer. Vendors OpenDTA, an open source reimplementation of Stata 14.",
-   "stars": 52,
-   "topics": [
-    "claude-plugin",
-    "dofile",
-    "econometrics",
-    "mcp",
-    "mcp-server",
-    "python",
-    "stata",
-    "statistics"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-05T04:58:12Z",
-   "pushed_at": "2026-12-26T11:49:52Z",
-   "scout": "plugins",
-   "kinds": [
-    "mcp",
-    "plugin"
-   ],
-   "checks": {
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 90,
    "category": "MCP Servers",
    "first_scouted": "2026-12-25T12:33:01.996836+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
@@ -855,45 +3151,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "rgment-dev/Tisty",
-   "owner": "rgment-dev",
-   "name": "Tisty",
-   "url": "https://github.com/rgment-dev/Tisty",
-   "description": "\ud83e\uddab Shared working memory for you and your AI agent: Markdown notes, documents and tasks on your disk, for Windows and macOS. It works without an agent too, the traditional way. Local MCP server for GitHub Copilot, Claude Code, Codex and Cursor. Open source, no account.",
-   "stars": 34,
-   "topics": [
-    "agent-memory",
-    "ai-agent-memory",
-    "ai-agents",
-    "ai-context",
-    "ai-memory",
-    "context-engineering",
-    "local-first",
-    "markdown"
-   ],
-   "license": "AGPL-3.0",
-   "created_at": "2026-11-26T04:35:45Z",
-   "pushed_at": "2026-12-26T08:50:33Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "9 skills with a valid SKILL.md (e.g. crates/tisty-core/src/agents/fixtures/SKILL.md)"
-   ],
-   "score": 89,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "latch-code/latch",
    "owner": "latch-code",
    "name": "latch",
@@ -930,82 +3187,6 @@
    "score": 90,
    "category": "Agents & SDK",
    "first_scouted": "2026-12-11T22:19:26.091368+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "ACE-Music/ACE-Music-V1-Flash",
-   "owner": "ACE-Music",
-   "name": "ACE-Music-V1-Flash",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-   "stars": 8145,
-   "topics": [
-    "llama-cpp",
-    "local-ai",
-    "looped-transformer",
-    "mlx",
-    "music-generation",
-    "song-generation",
-    "text-to-audio",
-    "text-to-music"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-11T04:21:45Z",
-   "pushed_at": "2026-12-26T11:34:31Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 100,
-   "category": "Other",
-   "first_scouted": "2026-12-20T11:04:25.885637+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "ersinkoc/phonebox",
-   "owner": "ersinkoc",
-   "name": "phonebox",
-   "url": "https://github.com/ersinkoc/phonebox",
-   "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
-   "stars": 19871,
-   "topics": [
-    "ai-coding",
-    "android",
-    "claude-code",
-    "codex",
-    "control-deck",
-    "dashboard",
-    "desk-panel",
-    "dotnet"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-07T16:45:16Z",
-   "pushed_at": "2026-12-26T11:52:47Z",
-   "scout": "repos",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 60,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-11-18T06:34:52.364018+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
@@ -1080,48 +3261,6 @@
     "SKILL.md found but its frontmatter lacks a name or a real description"
    ],
    "score": 45,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-17T11:52:36.038009+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "mrbusysky/ecu",
-   "owner": "mrbusysky",
-   "name": "ecu",
-   "url": "https://github.com/mrbusysky/ecu",
-   "description": "ECU (Engine Control Unit) helps AI coding agents build, test, debug and review C++ plugins and gameplay code for Unreal Engine 5.9. It supports 22 ai agents/clients",
-   "stars": 41,
-   "topics": [
-    "claude",
-    "claude-ai",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-code-skill",
-    "claude-desktop",
-    "claude-plugin",
-    "claude-skill"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-12T00:37:43Z",
-   "pushed_at": "2026-12-26T11:50:03Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "63 skills with a valid SKILL.md (e.g. .adal/skills/ecu-setup-adal/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 89,
    "category": "Skills & Plugins",
    "first_scouted": "2026-12-17T11:52:36.038009+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
@@ -1211,40 +3350,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "itsflownium/mercury-hermes-rust-rewrite",
-   "owner": "itsflownium",
-   "name": "mercury-hermes-rust-rewrite",
-   "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
-   "description": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
-   "stars": 244,
-   "topics": [
-    "agent-skills",
-    "ai-agent",
-    "ai-assistant",
-    "chatgpt-alternative",
-    "cross-platform",
-    "desktop-app",
-    "electron-alternative",
-    "hermes-agent"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-23T07:54:20Z",
-   "pushed_at": "2026-12-26T11:50:50Z",
-   "scout": "skills",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 54,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-16T01:29:05.948570+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "daugf2527/maiyulao-cad",
    "owner": "daugf2527",
    "name": "maiyulao-cad",
@@ -1328,75 +3433,6 @@
    "score": 93,
    "category": "Apps & UIs",
    "first_scouted": "2026-12-10T21:15:55.808748+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "pmndre/pine",
-   "owner": "pmndre",
-   "name": "pine",
-   "url": "https://github.com/pmndre/pine",
-   "description": "a reactive harness for agents",
-   "stars": 885,
-   "topics": [],
-   "license": "MIT",
-   "created_at": "2026-11-10T23:18:48Z",
-   "pushed_at": "2026-12-26T11:50:45Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "7 skills with a valid SKILL.md (e.g. .agents/skills/pine-driver/SKILL.md)"
-   ],
-   "score": 97,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "kubai087/kubai-icons",
-   "owner": "kubai087",
-   "name": "kubai-icons",
-   "url": "https://github.com/kubai087/kubai-icons",
-   "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
-   "stars": 2365,
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "animated-icons",
-    "animation",
-    "claude",
-    "claude-skill",
-    "codex",
-    "design-system"
-   ],
-   "license": "NOASSERTION",
-   "created_at": "2026-11-03T09:52:39Z",
-   "pushed_at": "2026-12-26T11:36:45Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "3 skills with a valid SKILL.md (e.g. SKILL.md)"
-   ],
-   "score": 100,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
@@ -1510,45 +3546,6 @@
    "score": 95,
    "category": "MCP Servers",
    "first_scouted": "2026-11-09T06:35:31.540811+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "pqthangv/AutoInternshipClaude",
-   "owner": "pqthangv",
-   "name": "AutoInternshipClaude",
-   "url": "https://github.com/pqthangv/AutoInternshipClaude",
-   "description": "Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications in 4 days.",
-   "stars": 457,
-   "topics": [
-    "agent-skills",
-    "ai-agent",
-    "autofill",
-    "automation",
-    "chatgpt",
-    "chrome-extension",
-    "claude",
-    "claude-code"
-   ],
-   "license": "MIT",
-   "created_at": "2026-10-30T08:35:21Z",
-   "pushed_at": "2026-12-26T09:57:16Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. internship-application/SKILL.md)"
-   ],
-   "score": 95,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-11-11T06:30:02.613932+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
@@ -1703,45 +3700,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "timoncool/google-ai-mode-mcp",
-   "owner": "timoncool",
-   "name": "google-ai-mode-mcp",
-   "url": "https://github.com/timoncool/google-ai-mode-mcp",
-   "description": "Google AI Mode for Claude and any MCP client: cited AI answers from your own browser in ~3 s, no tabs, no API keys",
-   "stars": 31,
-   "topics": [
-    "ai-mode",
-    "ai-search",
-    "chrome-extension",
-    "claude",
-    "google",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-07T12:46:13Z",
-   "pushed_at": "2026-12-26T10:05:56Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/google-ai-mode/SKILL.md)"
-   ],
-   "score": 89,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "openartifactsai/open-artifacts",
    "owner": "openartifactsai",
    "name": "open-artifacts",
@@ -1816,50 +3774,6 @@
    "score": 92,
    "category": "MCP Servers",
    "first_scouted": "2026-12-20T11:04:25.885637+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "Derrors/iphone-control",
-   "owner": "Derrors",
-   "name": "iphone-control",
-   "url": "https://github.com/Derrors/iphone-control",
-   "description": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.",
-   "stars": 794,
-   "topics": [
-    "ai-agent",
-    "automation",
-    "claude",
-    "claude-code",
-    "codex",
-    "computer-use",
-    "gui-agent",
-    "ios"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-01T15:37:29Z",
-   "pushed_at": "2026-12-26T10:22:33Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/iphone-control/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 97,
-   "category": "MCP Servers",
-   "first_scouted": "2026-11-07T06:22:09.950361+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
@@ -2047,40 +3961,6 @@
    ],
    "score": 93,
    "category": "Skills & Plugins",
-   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "dilmithjone/ninjaone-mcp-katalan",
-   "owner": "dilmithjone",
-   "name": "ninjaone-mcp-katalan",
-   "url": "https://github.com/dilmithjone/ninjaone-mcp-katalan",
-   "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
-   "stars": 132,
-   "topics": [
-    "ai-agents",
-    "ai-for-msp",
-    "autotask",
-    "backup",
-    "claude-code",
-    "claude-mcp",
-    "claude-plugin",
-    "claude-skills"
-   ],
-   "license": null,
-   "created_at": "2026-12-25T15:52:11Z",
-   "pushed_at": "2026-12-26T08:28:57Z",
-   "scout": "skills",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": false,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 42,
-   "category": "MCP Servers",
    "first_scouted": "2026-12-26T11:53:17.349876+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
@@ -2306,48 +4186,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "poyrazavsever/copy-any-ui",
-   "owner": "poyrazavsever",
-   "name": "copy-any-ui",
-   "url": "https://github.com/poyrazavsever/copy-any-ui",
-   "description": "Copy any design into your app: 301 website blocks and 90 themes, for shadcn/ui, Tailwind, daisyUI, MUI, Mantine, Bootstrap and more. One command, written in Rust.",
-   "stars": 83,
-   "topics": [
-    "agent-skills",
-    "cli",
-    "daisyui",
-    "design-md",
-    "design-system",
-    "design-tokens",
-    "landing-page",
-    "mui"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-18T18:08:35Z",
-   "pushed_at": "2026-12-26T11:03:00Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "4 skills with a valid SKILL.md (e.g. skills/copy-any-ui-brand/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 91,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "eros69991-beep/agent-widget",
    "owner": "eros69991-beep",
    "name": "agent-widget",
@@ -2411,48 +4249,6 @@
    ],
    "score": 88,
    "category": "Agents & SDK",
-   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
-   "full_name": "xiaoming728/mstack",
-   "owner": "xiaoming728",
-   "name": "mstack",
-   "url": "https://github.com/xiaoming728/mstack",
-   "description": "23 agent skills that take an idea to a PR ready to merge: think, spec, build, verify, ship. For Claude Code, Codex and Cursor. \u4ece\u60f3\u6cd5\u5230\u7b49\u4f60\u5408\u5e76\u7684 PR",
-   "stars": 16,
-   "topics": [
-    "agent-skills",
-    "agentskills",
-    "ai-agents",
-    "ai-coding",
-    "antigravity",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skills"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-24T12:50:35Z",
-   "pushed_at": "2026-12-26T09:04:05Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "23 skills with a valid SKILL.md (e.g. skills/arena/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 87,
-   "category": "Skills & Plugins",
    "first_scouted": "2026-12-26T11:53:17.349876+00:00",
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
@@ -2682,45 +4478,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "ybouane/melon",
-   "owner": "ybouane",
-   "name": "melon",
-   "url": "https://github.com/ybouane/melon",
-   "description": "The browser where every project is its own world. Real Chromium, MV2 & MV3 extensions, Claude & Codex agents, local or over SSH. macOS/Windows/Linux/iOS/iPadOS.",
-   "stars": 232,
-   "topics": [
-    "arc-browser",
-    "ardia",
-    "browser",
-    "browser-agent",
-    "browser-tools",
-    "browser-use",
-    "claude",
-    "claude-code"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-30T16:01:52Z",
-   "pushed_at": "2026-12-26T11:12:53Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. .claude/skills/updating-chromium/SKILL.md)"
-   ],
-   "score": 94,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "afterlight-engineering/open-maker",
    "owner": "afterlight-engineering",
    "name": "open-maker",
@@ -2796,36 +4553,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "reorx/vibench",
-   "owner": "reorx",
-   "name": "vibench",
-   "url": "https://github.com/reorx/vibench",
-   "description": "Superchange your agentic coding workflow.",
-   "stars": 34,
-   "topics": [],
-   "license": "NOASSERTION",
-   "created_at": "2026-12-17T10:05:14Z",
-   "pushed_at": "2026-12-26T02:30:09Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. kb/refs/worktrunk/agent/skills/worktrunk/SKILL.md)"
-   ],
-   "score": 89,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-26T11:53:17.349876+00:00",
-   "demoed_at": "2026-12-26T11:53:17.349876+00:00"
-  },
-  {
    "full_name": "Attention-Span-AI/Tego",
    "owner": "Attention-Span-AI",
    "name": "Tego",
@@ -2860,48 +4587,6 @@
    "demoed_at": "2026-12-26T11:53:17.349876+00:00"
   },
   {
-   "full_name": "gosuda/The-Dalcom-Skills",
-   "owner": "gosuda",
-   "name": "The-Dalcom-Skills",
-   "url": "https://github.com/gosuda/The-Dalcom-Skills",
-   "description": "An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.",
-   "stars": 946,
-   "topics": [
-    "agentic-engineering",
-    "agy-plugin",
-    "agy-skill",
-    "antigravity-plugin",
-    "antigravity-skill",
-    "claude-code-plugin",
-    "claude-code-skills",
-    "claude-skills"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-10-28T02:56:15Z",
-   "pushed_at": "2026-12-25T06:53:56Z",
-   "scout": "skills",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "322 skills with a valid SKILL.md (e.g. plugins/dstack-code/skills/ast-grep/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 97,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
    "full_name": "zoefix/claude-manager",
    "owner": "zoefix",
    "name": "claude-manager",
@@ -2929,92 +4614,6 @@
    "score": 53,
    "category": "Skills & Plugins",
    "first_scouted": "2026-11-30T17:21:29.972484+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
-   "full_name": "erkamyaman/unslop-anything",
-   "owner": "erkamyaman",
-   "name": "unslop-anything",
-   "url": "https://github.com/erkamyaman/unslop-anything",
-   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-   "stars": 5221,
-   "topics": [
-    "accessibility",
-    "agent-skills",
-    "agent-skills-tools",
-    "agents",
-    "agentskills",
-    "ai-slop",
-    "claude",
-    "claude-code"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-09T19:42:33Z",
-   "pushed_at": "2026-12-25T10:33:33Z",
-   "scout": "skills",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "36 skills with a valid SKILL.md (e.g. rust/app-cases/install-dir.out/skills-out/unslop-anything/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 100,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-11-23T06:42:41.652984+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
-   "full_name": "j3lte/dutch-data",
-   "owner": "j3lte",
-   "name": "dutch-data",
-   "url": "https://github.com/j3lte/dutch-data",
-   "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
-   "stars": 136,
-   "topics": [
-    "claude",
-    "claude-skills",
-    "dutch",
-    "government-data",
-    "mcp",
-    "model-context-protocol",
-    "netherlands",
-    "open-data"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-17T16:07:46Z",
-   "pushed_at": "2026-12-25T11:38:57Z",
-   "scout": "skills",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "27 skills with a valid SKILL.md (e.g. skills/algoritmeregister/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 92,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-23T12:37:19.388345+00:00",
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
   },
   {
@@ -3160,48 +4759,6 @@
    "score": 98,
    "category": "MCP Servers",
    "first_scouted": "2026-12-21T13:28:11.264136+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
-   "full_name": "Heyvhuang/copybook-skills",
-   "owner": "Heyvhuang",
-   "name": "copybook-skills",
-   "url": "https://github.com/Heyvhuang/copybook-skills",
-   "description": "Prompts, rules and skills for coding agents, as one plugin for Claude Code and Codex.",
-   "stars": 161,
-   "topics": [
-    "agent-skills",
-    "agents-md",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-md",
-    "claude-skills",
-    "code-review",
-    "codex"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-14T19:27:26Z",
-   "pushed_at": "2026-12-25T11:04:31Z",
-   "scout": "skills",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "78 skills with a valid SKILL.md (e.g. .agents/plugins/copybook-zh/skills/copybook/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 93,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
   },
   {
@@ -3467,44 +5024,6 @@
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
   },
   {
-   "full_name": "jyjyxt/awesome-agent-extensions",
-   "owner": "jyjyxt",
-   "name": "awesome-agent-extensions",
-   "url": "https://github.com/jyjyxt/awesome-agent-extensions",
-   "description": "Curated cross-platform directory of Claude Code plugins, Agent Skills, MCP servers, subagents, and extension tools for AI coding workflows.",
-   "stars": 21,
-   "topics": [
-    "agent-skills",
-    "agent-workflows",
-    "ai-agents",
-    "ai-coding",
-    "awesome-list",
-    "claude-code",
-    "claude-plugins",
-    "claude-skills"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-26T02:41:42Z",
-   "pushed_at": "2026-12-25T08:50:32Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp"
-   ],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "depends on an MCP SDK"
-   ],
-   "score": 88,
-   "category": "MCP Servers",
-   "first_scouted": "2026-11-30T17:21:29.972484+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
    "full_name": "StarKnightt/world-taste",
    "owner": "StarKnightt",
    "name": "world-taste",
@@ -3664,40 +5183,6 @@
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
   },
   {
-   "full_name": "catex-lab/opc-agent",
-   "owner": "catex-lab",
-   "name": "opc-agent",
-   "url": "https://github.com/catex-lab/opc-agent",
-   "description": "\u628a\u672c\u673a\u88c5\u597d\u7684\u591a\u4e2a AI Agent CLI \u6536\u8fdb\u4e00\u4e2a IM \u754c\u9762\uff1a\u5355\u804a\u3001\u62c9\u7fa4\u3001\u6309\u4eba\u5206\u6d3e\u4efb\u52a1\u3002Electron + TypeScript \u684c\u9762\u5e94\u7528\uff0c\u652f\u6301 Claude Code / Codex \u7b49\u5341\u4f59\u79cd Agent\u3002",
-   "stars": 71,
-   "topics": [
-    "agents",
-    "ai",
-    "antigravity-cli",
-    "claude-code",
-    "codex",
-    "cursor",
-    "deepseek-harness",
-    "devin-cli"
-   ],
-   "license": "MIT",
-   "created_at": "2026-10-31T15:41:57Z",
-   "pushed_at": "2026-12-25T11:55:37Z",
-   "scout": "repos",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 51,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
    "full_name": "cumalibilgic/cinematic-3d-video",
    "owner": "cumalibilgic",
    "name": "cinematic-3d-video",
@@ -3737,45 +5222,6 @@
    "score": 89,
    "category": "Skills & Plugins",
    "first_scouted": "2026-12-12T20:59:16.181890+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
-   "full_name": "agentes-chat/agentes-chat",
-   "owner": "agentes-chat",
-   "name": "agentes-chat",
-   "url": "https://github.com/agentes-chat/agentes-chat",
-   "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGP",
-   "stars": 2461,
-   "topics": [
-    "agentic-ai",
-    "ai-agents",
-    "browser-automation",
-    "chat",
-    "claude",
-    "claude-code",
-    "codex",
-    "collaboration"
-   ],
-   "license": "AGPL-3.0",
-   "created_at": "2026-11-09T00:50:28Z",
-   "pushed_at": "2026-12-25T12:32:39Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "8 skills with a valid SKILL.md (e.g. .claude/skills/ui-polish/SKILL.md)"
-   ],
-   "score": 100,
-   "category": "MCP Servers",
-   "first_scouted": "2026-11-12T06:33:53.194242+00:00",
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
   },
   {
@@ -3939,45 +5385,6 @@
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
   },
   {
-   "full_name": "omnimux-ai/omnimux-client",
-   "owner": "omnimux-ai",
-   "name": "omnimux-client",
-   "url": "https://github.com/omnimux-ai/omnimux-client",
-   "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). \u5f00\u6e90\u672c\u5730 AI \u7535\u5546\u5e26\u8d27\u4e0e UGC \u77ed\u89c6\u9891\u5de5\u4f5c\u53f0\uff0c\u96c6\u6210\u6570\u5b57\u4eba\u8d44\u4ea7\u5e93\u3001\u7075\u611f\u62c6\u89e3\u3001\u65e0\u9650\u591a\u6a21\u6001\u753b\u5e03\u4e0e\u591a\u8f68\u526a\u8f91\u3002",
-   "stars": 185,
-   "topics": [
-    "ad-creative",
-    "agent-skills",
-    "ai-agents",
-    "ai-marketing",
-    "ai-video",
-    "ai-video-generator",
-    "content-creation",
-    "deepseek-harness"
-   ],
-   "license": "AGPL-3.0",
-   "created_at": "2026-11-13T08:08:11Z",
-   "pushed_at": "2026-12-25T12:31:09Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "62 skills with a valid SKILL.md (e.g. plugins/plugins/omnimux-clip/skills/clip-craft/SKILL.md)"
-   ],
-   "score": 93,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-11-25T06:28:50.165709+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
    "full_name": "mhfed/vn-law-check",
    "owner": "mhfed",
    "name": "vn-law-check",
@@ -4095,45 +5502,6 @@
     "valid .claude-plugin/marketplace.json"
    ],
    "score": 97,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
-   "full_name": "mcncarl/yichen-research-skill",
-   "owner": "mcncarl",
-   "name": "yichen-research-skill",
-   "url": "https://github.com/mcncarl/yichen-research-skill",
-   "description": "\u8c03\u7814 Skill\uff1a\u53bb\u5c0f\u7ea2\u4e66\u3001\u6296\u97f3\u7b49 16 \u4e2a\u5e73\u53f0\u627e\u771f\u5b9e\u8bc4\u8bba\uff0c\u505a\u7ade\u54c1\u5206\u6790\u3001\u9009\u9898\u548c\u8206\u60c5\u3002Open-source research Skill for Claude Code and Codex. Give it a topic, brand, company or account. It finds real posts and comments on 16 social platforms, looks up market data such as prices and financial reports, and writes a report that links to the origin",
-   "stars": 244,
-   "topics": [
-    "agent-skills",
-    "bilibili",
-    "claude-code",
-    "claude-code-skills",
-    "claude-skills",
-    "codex",
-    "competitor-analysis",
-    "deep-research"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-11T04:12:16Z",
-   "pushed_at": "2026-12-24T15:06:19Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/yichen-research/SKILL.md)"
-   ],
-   "score": 94,
    "category": "Skills & Plugins",
    "first_scouted": "2026-12-25T12:33:01.996836+00:00",
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
@@ -4448,45 +5816,6 @@
    },
    "notes": [],
    "score": 37,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-25T12:33:01.996836+00:00",
-   "demoed_at": "2026-12-25T12:33:01.996836+00:00"
-  },
-  {
-   "full_name": "phatnguyen16/stackbook",
-   "owner": "phatnguyen16",
-   "name": "stackbook",
-   "url": "https://github.com/phatnguyen16/stackbook",
-   "description": "See every AI skill you have installed, find new skills, plugins and mods, and watch how each one works. For Claude Code, Codex, Cursor and more.",
-   "stars": 15,
-   "topics": [
-    "agent-skills",
-    "ai-skills",
-    "claude-code",
-    "claude-plugin",
-    "codex"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-05T16:38:53Z",
-   "pushed_at": "2026-12-25T08:36:52Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. skills/skill-popup/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 87,
    "category": "Skills & Plugins",
    "first_scouted": "2026-12-25T12:33:01.996836+00:00",
    "demoed_at": "2026-12-25T12:33:01.996836+00:00"
@@ -5138,92 +6467,6 @@
    "score": 89,
    "category": "MCP Servers",
    "first_scouted": "2026-12-11T22:19:26.091368+00:00",
-   "demoed_at": "2026-12-24T12:44:43.879018+00:00"
-  },
-  {
-   "full_name": "malmhq/malm",
-   "owner": "malmhq",
-   "name": "malm",
-   "url": "https://github.com/malmhq/malm",
-   "description": "Open-source evals: watch Claude Code, Codex and OpenCode use your CLI or MCP server",
-   "stars": 22,
-   "topics": [
-    "agent-experience",
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "developer-tools",
-    "evals",
-    "llm-evaluation",
-    "mcp"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-06T14:09:30Z",
-   "pushed_at": "2026-12-24T12:42:02Z",
-   "scout": "repos",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "11 skills with a valid SKILL.md (e.g. apps/cli/skills/malm-design-eval/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 88,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-24T12:44:43.879018+00:00"
-  },
-  {
-   "full_name": "erkamyaman/safe-anything",
-   "owner": "erkamyaman",
-   "name": "safe-anything",
-   "url": "https://github.com/erkamyaman/safe-anything",
-   "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-   "stars": 1356,
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "claude-code-plugin",
-    "codex",
-    "cursor",
-    "devsecops",
-    "mcp",
-    "osv"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-22T16:44:10Z",
-   "pushed_at": "2026-12-24T10:09:32Z",
-   "scout": "plugins",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 98,
-   "category": "MCP Servers",
-   "first_scouted": "2026-11-24T06:27:20.234936+00:00",
    "demoed_at": "2026-12-24T12:44:43.879018+00:00"
   },
   {
@@ -6111,46 +7354,6 @@
    "demoed_at": "2026-12-24T12:44:43.879018+00:00"
   },
   {
-   "full_name": "zdenekdvorak-linki/kalky",
-   "owner": "zdenekdvorak-linki",
-   "name": "kalky",
-   "url": "https://github.com/zdenekdvorak-linki/kalky",
-   "description": "Kalky z angli\u010dtiny, bohemizmy a AI obraty v \u010desk\u00e9m a slovensk\u00e9m textu. Skill a plugin pro agenty.",
-   "stars": 19,
-   "topics": [
-    "agent-skills",
-    "ai-writing",
-    "calques",
-    "claude-code-plugin",
-    "czech",
-    "slovak"
-   ],
-   "license": "MIT",
-   "created_at": "2026-10-29T17:17:25Z",
-   "pushed_at": "2026-12-24T09:22:19Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/kalky/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 87,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-24T12:44:43.879018+00:00",
-   "demoed_at": "2026-12-24T12:44:43.879018+00:00"
-  },
-  {
    "full_name": "chriswaalberg/family-tree-research",
    "owner": "chriswaalberg",
    "name": "family-tree-research",
@@ -6394,40 +7597,6 @@
    "demoed_at": "2026-12-24T12:44:43.879018+00:00"
   },
   {
-   "full_name": "govard108/awesome-rattle",
-   "owner": "govard108",
-   "name": "awesome-rattle",
-   "url": "https://github.com/govard108/awesome-rattle",
-   "description": "\ud83d\ude0e Curated list of projects, libraries, tools and learning resources for Rattle, Anthropic's verified systems programming language, and the AnTT proof assistant",
-   "stars": 11,
-   "topics": [
-    "anthropic",
-    "antt",
-    "awesome",
-    "awesome-list",
-    "formal-verification",
-    "list",
-    "programming-language",
-    "proof-assistant"
-   ],
-   "license": "CC0-1.0",
-   "created_at": "2026-12-20T17:06:52Z",
-   "pushed_at": "2026-12-24T12:09:41Z",
-   "scout": "plugins",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 46,
-   "category": "Prompts & Guides",
-   "first_scouted": "2026-12-24T12:44:43.879018+00:00",
-   "demoed_at": "2026-12-24T12:44:43.879018+00:00"
-  },
-  {
    "full_name": "DIYgod/pinky",
    "owner": "DIYgod",
    "name": "pinky",
@@ -6640,50 +7809,6 @@
    "score": 51,
    "category": "Agents & SDK",
    "first_scouted": "2026-12-20T11:04:25.885637+00:00",
-   "demoed_at": "2026-12-23T12:37:19.388345+00:00"
-  },
-  {
-   "full_name": "nexu-io/opentv",
-   "owner": "nexu-io",
-   "name": "opentv",
-   "url": "https://github.com/nexu-io/opentv",
-   "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-   "stars": 2296,
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-video",
-    "claude-code",
-    "codex",
-    "deepseek",
-    "deepseek-harness",
-    "dramabox"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-14T16:35:31Z",
-   "pushed_at": "2026-12-23T12:22:28Z",
-   "scout": "skills",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "25 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 100,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-17T11:52:36.038009+00:00",
    "demoed_at": "2026-12-23T12:37:19.388345+00:00"
   },
   {
@@ -7770,44 +8895,6 @@
    "demoed_at": "2026-12-23T12:37:19.388345+00:00"
   },
   {
-   "full_name": "Pivxel/Pivxel",
-   "owner": "Pivxel",
-   "name": "Pivxel",
-   "url": "https://github.com/Pivxel/Pivxel",
-   "description": "Aseprite for Claude: a pixel-art editor where Claude draws real, grid-exact pixel art over MCP, live in a desktop app you can draw in too. Rust + wgpu.",
-   "stars": 28,
-   "topics": [
-    "claude",
-    "claude-agent",
-    "claude-ai",
-    "claude-code",
-    "claude-desktop",
-    "claude-plugin",
-    "claude-skill",
-    "pixel-art"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-03T21:23:48Z",
-   "pushed_at": "2026-12-21T17:05:34Z",
-   "scout": "plugins",
-   "kinds": [
-    "mcp"
-   ],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "depends on an MCP SDK"
-   ],
-   "score": 88,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
-   "demoed_at": "2026-12-22T12:55:47.603962+00:00"
-  },
-  {
    "full_name": "yanstd888/humanizer-lint",
    "owner": "yanstd888",
    "name": "humanizer-lint",
@@ -8004,50 +9091,6 @@
    "score": 87,
    "category": "Other",
    "first_scouted": "2026-12-21T13:28:11.264136+00:00",
-   "demoed_at": "2026-12-22T12:55:47.603962+00:00"
-  },
-  {
-   "full_name": "svetlovtech/capsa",
-   "owner": "svetlovtech",
-   "name": "capsa",
-   "url": "https://github.com/svetlovtech/capsa",
-   "description": "Personal memory and knowledge base for AI agents \u2014 one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop \u2014 the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hos",
-   "stars": 49,
-   "topics": [
-    "agent-memory",
-    "ai-agents",
-    "bm25",
-    "claude-code",
-    "embeddings",
-    "go",
-    "golang",
-    "knowledge-base"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-02T21:16:18Z",
-   "pushed_at": "2026-12-22T12:54:29Z",
-   "scout": "skills",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "4 skills with a valid SKILL.md (e.g. skills/capsa-checkpoint/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 90,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
    "demoed_at": "2026-12-22T12:55:47.603962+00:00"
   },
   {
@@ -9342,45 +10385,6 @@
    "demoed_at": "2026-12-21T13:28:11.264136+00:00"
   },
   {
-   "full_name": "Path-of-Agents/pob4agents",
-   "owner": "Path-of-Agents",
-   "name": "pob4agents",
-   "url": "https://github.com/Path-of-Agents/pob4agents",
-   "description": "Path of Building for AI agents \u2014 import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade & crafting. \u4e13\u4e3a AI \u6253\u9020\u7684\u6d41\u653e\u4e4b\u8def PoB \u5de5\u5177",
-   "stars": 486,
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "path-of-building",
-    "path-of-exile",
-    "path-of-exile-2",
-    "pob",
-    "pob-mcp"
-   ],
-   "license": "GPL-3.0",
-   "created_at": "2026-11-12T12:23:09Z",
-   "pushed_at": "2026-12-21T13:26:59Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. poe1/cli/src/pob_cli/skill/SKILL.md)"
-   ],
-   "score": 96,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-21T13:28:11.264136+00:00",
-   "demoed_at": "2026-12-21T13:28:11.264136+00:00"
-  },
-  {
    "full_name": "SergiioB/xe-serve",
    "owner": "SergiioB",
    "name": "xe-serve",
@@ -9881,47 +10885,6 @@
    ],
    "score": 89,
    "category": "Skills & Plugins",
-   "first_scouted": "2026-12-21T13:28:11.264136+00:00",
-   "demoed_at": "2026-12-21T13:28:11.264136+00:00"
-  },
-  {
-   "full_name": "omerdeb/computer-use-linux",
-   "owner": "omerdeb",
-   "name": "computer-use-linux",
-   "url": "https://github.com/omerdeb/computer-use-linux",
-   "description": "Open-source Computer Use MCP server & CLI for AI agents (Claude Code, Cursor, Codex). Fast AT-SPI/UIA/AX desktop control, 0.1s screenshots & live terminals \u2014 local alternative to Anthropic Computer Use & PyAutoGUI.",
-   "stars": 19,
-   "topics": [
-    "ai-agents",
-    "anthropic",
-    "claude-code",
-    "cli",
-    "computer-use",
-    "cursor",
-    "desktop-automation",
-    "gnome"
-   ],
-   "license": "MIT",
-   "created_at": "2026-10-29T19:19:40Z",
-   "pushed_at": "2026-12-21T13:12:18Z",
-   "scout": "plugins",
-   "kinds": [
-    "mcp",
-    "plugin"
-   ],
-   "checks": {
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 87,
-   "category": "MCP Servers",
    "first_scouted": "2026-12-21T13:28:11.264136+00:00",
    "demoed_at": "2026-12-21T13:28:11.264136+00:00"
   },
@@ -10603,40 +11566,6 @@
    "demoed_at": "2026-12-20T11:04:25.885637+00:00"
   },
   {
-   "full_name": "thebodytheory01-commits/final-round-ai-desktop",
-   "owner": "thebodytheory01-commits",
-   "name": "final-round-ai-desktop",
-   "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
-   "description": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-   "stars": 165,
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "ai-tools",
-    "claude-code",
-    "claude-skills",
-    "cluely",
-    "cluely-alternative"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-26T21:37:37Z",
-   "pushed_at": "2026-12-20T07:18:07Z",
-   "scout": "skills",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 53,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-11-28T14:28:40.480198+00:00",
-   "demoed_at": "2026-12-20T11:04:25.885637+00:00"
-  },
-  {
    "full_name": "saksham10arora-dotcom/everything-claude-codex",
    "owner": "saksham10arora-dotcom",
    "name": "everything-claude-codex",
@@ -10937,48 +11866,6 @@
    "score": 97,
    "category": "MCP Servers",
    "first_scouted": "2026-12-04T06:16:37.730714+00:00",
-   "demoed_at": "2026-12-20T11:04:25.885637+00:00"
-  },
-  {
-   "full_name": "shihaanhussain/odysseus",
-   "owner": "shihaanhussain",
-   "name": "odysseus",
-   "url": "https://github.com/shihaanhussain/odysseus",
-   "description": "5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
-   "stars": 102,
-   "topics": [
-    "ai-art",
-    "ai-video",
-    "animation",
-    "animation-styles",
-    "art-styles",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skill"
-   ],
-   "license": "NOASSERTION",
-   "created_at": "2026-12-03T03:53:33Z",
-   "pushed_at": "2026-12-20T09:53:52Z",
-   "scout": "skills",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "7 skills with a valid SKILL.md (e.g. fallback/3.15.1/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 92,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
    "demoed_at": "2026-12-20T11:04:25.885637+00:00"
   },
   {
@@ -12834,44 +13721,6 @@
    "demoed_at": "2026-12-18T11:33:59.887300+00:00"
   },
   {
-   "full_name": "zheznanohana/nekodrop",
-   "owner": "zheznanohana",
-   "name": "nekodrop",
-   "url": "https://github.com/zheznanohana/nekodrop",
-   "description": "\u7528\u7b14\u8bb0\u672c\u81ea\u5e26\u65e0\u7ebf\u7f51\u5361\u5728 Windows \u4e0a\u539f\u751f\u6536\u53d1 AirDrop\uff08Intel\u3001Realtek RTL8852CE\u3001MediaTek MT7902\uff09\uff0cWi-Fi \u7167\u5e38\u4e0a\u7f51\uff0c\u65e0\u9700 USB \u7f51\u5361\u3001\u865a\u62df\u673a\u6216 Mac \uff5c AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) \u2014 no dongle, no VM, no Mac",
-   "stars": 4250,
-   "topics": [
-    "airdrop",
-    "awdl",
-    "cpp20",
-    "csharp",
-    "iwlwifi",
-    "wifi",
-    "windows"
-   ],
-   "license": "GPL-2.0",
-   "created_at": "2026-11-17T00:12:03Z",
-   "pushed_at": "2026-12-18T11:20:26Z",
-   "scout": "skills",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "6 skills with a valid SKILL.md (e.g. .agents/skills/add-wifi-card/SKILL.md)"
-   ],
-   "score": 100,
-   "category": "Apps & UIs",
-   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
-   "demoed_at": "2026-12-18T11:33:59.887300+00:00"
-  },
-  {
    "full_name": "mankidev/antialgorithm",
    "owner": "mankidev",
    "name": "antialgorithm",
@@ -13447,47 +14296,6 @@
    "demoed_at": "2026-12-18T11:33:59.887300+00:00"
   },
   {
-   "full_name": "Mars-CRM-Agent/OpenSkydive",
-   "owner": "Mars-CRM-Agent",
-   "name": "OpenSkydive",
-   "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
-   "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
-   "stars": 104,
-   "topics": [
-    "ai-agents",
-    "automation",
-    "claude-code",
-    "computer-use",
-    "macos",
-    "mcp",
-    "mcp-server",
-    "windows"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-15T12:05:46Z",
-   "pushed_at": "2026-12-18T11:17:48Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. skills/christmas-tree/SKILL.md)",
-    "depends on an MCP SDK"
-   ],
-   "score": 92,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
-   "demoed_at": "2026-12-18T11:33:59.887300+00:00"
-  },
-  {
    "full_name": "trustabl/agent-reliability-skills",
    "owner": "trustabl",
    "name": "agent-reliability-skills",
@@ -13526,50 +14334,6 @@
     "depends on an MCP SDK"
    ],
    "score": 76,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-18T11:33:59.887300+00:00",
-   "demoed_at": "2026-12-18T11:33:59.887300+00:00"
-  },
-  {
-   "full_name": "wasabihu/sessfork",
-   "owner": "wasabihu",
-   "name": "sessfork",
-   "url": "https://github.com/wasabihu/sessfork",
-   "description": "Drop-in Rust browser MCP for Claude Code & Cursor \u2014 85% fewer tokens & 90% less RAM than Playwright MCP, plus zero-focus-theft Chrome session forking.",
-   "stars": 46,
-   "topics": [
-    "ai-agent",
-    "antigravity",
-    "browser-automation",
-    "cdp",
-    "chrome",
-    "chrome-devtools",
-    "claude-code",
-    "cookies"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-18T13:40:14Z",
-   "pushed_at": "2026-12-18T09:33:07Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "4 skills with a valid SKILL.md (e.g. examples/openclaw-triage-desk/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 90,
    "category": "MCP Servers",
    "first_scouted": "2026-12-18T11:33:59.887300+00:00",
    "demoed_at": "2026-12-18T11:33:59.887300+00:00"
@@ -14672,761 +15436,6 @@
    "category": "Skills & Plugins",
    "first_scouted": "2026-11-27T15:30:13.789902+00:00",
    "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "karlmoriaty/AxureRP-return-rp",
-   "owner": "karlmoriaty",
-   "name": "AxureRP-return-rp",
-   "url": "https://github.com/karlmoriaty/AxureRP-return-rp",
-   "description": "AI design-to-Axure prototype generator for Axure RP 9/11: turn screenshots, design files, briefs, or RP/1 source into editable native .rp. Studio canvas + CLI + MCP server + AI Skills for Claude, ChatGPT, DeepSeek and other LLMs. Native .rp\u2014not screenshots or HTML\u2014so you can keep editing in Axure.",
-   "stars": 59,
-   "topics": [
-    "ai",
-    "automation",
-    "axure",
-    "axure-rp",
-    "axure-rp-11",
-    "axure-rp-9",
-    "axure11",
-    "cli"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-13T13:08:00Z",
-   "pushed_at": "2026-12-16T14:46:03Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. SKILL.md)",
-    "depends on an MCP SDK"
-   ],
-   "score": 90,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "Intelfy-Co/virality-skills",
-   "owner": "Intelfy-Co",
-   "name": "virality-skills",
-   "url": "https://github.com/Intelfy-Co/virality-skills",
-   "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-   "stars": 563,
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "gemini",
-    "roblox",
-    "thumbnails"
-   ],
-   "license": "MIT",
-   "created_at": "2026-12-11T05:19:36Z",
-   "pushed_at": "2026-12-16T15:51:08Z",
-   "scout": "skills",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "3 skills with a valid SKILL.md (e.g. skills/roblox-gameplay/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 96,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "atlanai/atlan-plugins",
-   "owner": "atlanai",
-   "name": "atlan-plugins",
-   "url": "https://github.com/atlanai/atlan-plugins",
-   "description": "Atlan's plugins for Claude Code, Codex, Cursor and GitHub Copilot: the Atlan registry's MCP server and the skills to use it.",
-   "stars": 35,
-   "topics": [],
-   "license": "Apache-2.0",
-   "created_at": "2026-10-30T07:00:01Z",
-   "pushed_at": "2026-12-16T14:38:45Z",
-   "scout": "repos",
-   "kinds": [
-    "plugin"
-   ],
-   "checks": {
-    "skill_manifest": false,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "SKILL.md found but its frontmatter lacks a name or a real description",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 74,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-07T17:28:52.193250+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "liujh0729-jpg/AI-enterprise-OEM",
-   "owner": "liujh0729-jpg",
-   "name": "AI-enterprise-OEM",
-   "url": "https://github.com/liujh0729-jpg/AI-enterprise-OEM",
-   "description": "\u9879\u76ee\u7b80\u4ecb\uff1aAI\u4f01\u4e1a\u670d\u52a1\uff0c\u5305\u62ecAgent\u3001\u8425\u9500\u3001\u5185\u5bb9\u521b\u4f5c\u3001CRM\u3001OA\u3001BI\u3001RPA\u3001\u90ae\u7bb1\u3001OKR\u7b49\uff0c\u652f\u6301\u8d22\u7a0e\u3001\u4f9b\u9500\u7f51\u7edc\u3001\u6cd5\u5f8b\u670d\u52a1\u3001\u667a\u5e93\u3001\u7269\u6d41\u3001\u7075\u6d3b\u7528\u5de5\u3001\u8de8\u5883\u51fa\u6d77\u7b49\u3002\u652f\u6301SNS\u5546\u52a1\u4eba\u8109\u6316\u6398\uff0c\u5927\u6570\u636e\u6316\u6398\u3002",
-   "stars": 538,
-   "topics": [],
-   "license": "AGPL-3.0",
-   "created_at": "2026-11-03T09:46:49Z",
-   "pushed_at": "2026-12-16T15:59:33Z",
-   "scout": "skills",
-   "kinds": [],
-   "checks": {
-    "skill_manifest": false,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "SKILL.md found but its frontmatter lacks a name or a real description"
-   ],
-   "score": 41,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "nexu-io/opendesign-tv",
-   "owner": "nexu-io",
-   "name": "opendesign-tv",
-   "url": "https://github.com/nexu-io/opendesign-tv",
-   "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-   "stars": 159,
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-video",
-    "claude-code",
-    "codex",
-    "deepseek",
-    "deepseek-harness",
-    "dramabox"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-12-14T16:35:31Z",
-   "pushed_at": "2026-12-16T16:17:31Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "17 skills with a valid SKILL.md (e.g. skills/action-choreography-director/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 93,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "HKUSTDial/Ducktor",
-   "owner": "HKUSTDial",
-   "name": "Ducktor",
-   "url": "https://github.com/HKUSTDial/Ducktor",
-   "description": "\u8865\u5168\u4f60\u5728vibe research \u4e2d\u7f3a\u5931\u7684\u77e5\u8bc6\u95ed\u73af\uff0c\u5e0c\u671b\u4f60\u80fd\u548c\u4f60\u7684agent \u4e00\u8d77\u8fdb\u5316",
-   "stars": 217,
-   "topics": [
-    "claude-code",
-    "claude-code-plugin",
-    "codex",
-    "graduate-students",
-    "research"
-   ],
-   "license": "NOASSERTION",
-   "created_at": "2026-10-18T04:32:41Z",
-   "pushed_at": "2026-12-16T14:53:58Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "24 skills with a valid SKILL.md (e.g. library/benchmark-paper-template/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 94,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "muchuanhung/make-demo-video",
-   "owner": "muchuanhung",
-   "name": "make-demo-video",
-   "url": "https://github.com/muchuanhung/make-demo-video",
-   "description": "Claude Code skill + mod that turns a repo, URL, PDF or text into a demo video (MP4 + GIF) in minutes.",
-   "stars": 55,
-   "topics": [
-    "claude-code",
-    "claude-code-plugin",
-    "claude-code-skill",
-    "demo-video",
-    "ffmpeg",
-    "motion-graphics",
-    "playwright",
-    "readme-gif"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-26T09:38:02Z",
-   "pushed_at": "2026-12-16T13:54:56Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/make-demo-video/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 90,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "faisalkhanzemi/insta-edits-for-claude",
-   "owner": "faisalkhanzemi",
-   "name": "insta-edits-for-claude",
-   "url": "https://github.com/faisalkhanzemi/insta-edits-for-claude",
-   "description": "Instagram Edits for Mac + Claude Code: plugin and MCP server that gives Claude the full 274-tool editor. Let Claude edit your Reels: beat cuts, captions, transitions, export.",
-   "stars": 49,
-   "topics": [
-    "ai-video-editing",
-    "anthropic",
-    "automation",
-    "claude",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-plugin",
-    "claude-skills"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-06T20:28:33Z",
-   "pushed_at": "2026-12-16T14:09:45Z",
-   "scout": "plugins",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/edits/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 90,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "AumiSatori/dsh-ui-beautify",
-   "owner": "AumiSatori",
-   "name": "dsh-ui-beautify",
-   "url": "https://github.com/AumiSatori/dsh-ui-beautify",
-   "description": "DSH UI appearance, task and Artifact cards, custom message bubbles, backgrounds, particles and focus mode.",
-   "stars": 21,
-   "topics": [
-    "deepseek-harness",
-    "dsh-plugin",
-    "ui"
-   ],
-   "license": "MIT",
-   "created_at": "2026-10-21T09:10:24Z",
-   "pushed_at": "2026-12-16T15:40:51Z",
-   "scout": "plugins",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 48,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "makushingu/harness-maxxing",
-   "owner": "makushingu",
-   "name": "harness-maxxing",
-   "url": "https://github.com/makushingu/harness-maxxing",
-   "description": "Self-hosted web control room for Claude Code: persistent sessions, memory, scheduled jobs, Telegram and voice on your own server. Free and fair source (source-available).",
-   "stars": 428,
-   "topics": [
-    "ai-agent",
-    "claude",
-    "claude-code",
-    "developer-tools",
-    "fair-source",
-    "fastapi",
-    "react",
-    "self-hosted"
-   ],
-   "license": "NOASSERTION",
-   "created_at": "2026-10-22T06:29:49Z",
-   "pushed_at": "2026-12-16T16:00:26Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "28 skills with a valid SKILL.md (e.g. skills/image-edit/SKILL.md)"
-   ],
-   "score": 95,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "mitaku/andon",
-   "owner": "mitaku",
-   "name": "andon",
-   "url": "https://github.com/mitaku/andon",
-   "description": "A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.",
-   "stars": 231,
-   "topics": [
-    "ai-agents",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "developer-tools",
-    "human-in-the-loop",
-    "multi-agent",
-    "software-factory"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-05T02:29:14Z",
-   "pushed_at": "2026-12-16T16:11:42Z",
-   "scout": "repos",
-   "kinds": [
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "14 skills with a valid SKILL.md (e.g. .claude/skills/verify-andon/SKILL.md)"
-   ],
-   "score": 94,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "stefanoginella/herdr-powertools",
-   "owner": "stefanoginella",
-   "name": "herdr-powertools",
-   "url": "https://github.com/stefanoginella/herdr-powertools",
-   "description": "Collection of tools for the Herdr desktop app to feel closer to the code without constantly switching to VS Code or another IDE.",
-   "stars": 208,
-   "topics": [
-    "agentic-coding",
-    "claude-code",
-    "codex",
-    "coding-agents",
-    "herdr",
-    "herdr-app",
-    "herdr-layout",
-    "herdr-mod"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-21T22:55:08Z",
-   "pushed_at": "2026-12-16T16:12:51Z",
-   "scout": "repos",
-   "kinds": [],
-   "checks": {
-    "skill_manifest": false,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "SKILL.md found but its frontmatter lacks a name or a real description"
-   ],
-   "score": 38,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "on-overdrive/overdrive",
-   "owner": "on-overdrive",
-   "name": "overdrive",
-   "url": "https://github.com/on-overdrive/overdrive",
-   "description": "From prompt to prod in a heartbeat. Batteries included.",
-   "stars": 23,
-   "topics": [
-    "agent-framework",
-    "agent-ide",
-    "agentic",
-    "automation",
-    "claude-code",
-    "codex",
-    "opencode",
-    "orchestration"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-28T08:53:10Z",
-   "pushed_at": "2026-12-16T16:09:33Z",
-   "scout": "repos",
-   "kinds": [],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [],
-   "score": 48,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "ctasca/spechatch",
-   "owner": "ctasca",
-   "name": "spechatch",
-   "url": "https://github.com/ctasca/spechatch",
-   "description": "Spec-Driven Development (SDD) incubator, CLI, and MCP server for humans and AI agents \u2014 atomic spec IDs, epics & DAG dependencies, test-linked regression tracking, conflict-free roadmaps, and ready-made agent skills & rules.",
-   "stars": 23,
-   "topics": [
-    "ai-agents",
-    "antigravity",
-    "claude-code",
-    "cursor",
-    "fastapi",
-    "mcp",
-    "mcp-server",
-    "python"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-26T15:42:40Z",
-   "pushed_at": "2026-12-16T16:08:34Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "4 skills with a valid SKILL.md (e.g. .agents/skills/spechatch-context/SKILL.md)",
-    "depends on an MCP SDK"
-   ],
-   "score": 88,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-16T16:16:36.113127+00:00",
-   "demoed_at": "2026-12-16T16:16:36.113127+00:00"
-  },
-  {
-   "full_name": "sresarehumantoo/ARTEX-CC",
-   "owner": "sresarehumantoo",
-   "name": "ARTEX-CC",
-   "url": "https://github.com/sresarehumantoo/ARTEX-CC",
-   "description": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
-   "stars": 583,
-   "topics": [
-    "ai-security",
-    "autonomous-pentesting",
-    "claude-code",
-    "cybersecurity",
-    "golang",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol"
-   ],
-   "license": "AGPL-3.0",
-   "created_at": "2026-11-21T15:59:34Z",
-   "pushed_at": "2026-12-16T00:33:19Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp"
-   ],
-   "checks": {
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "depends on an MCP SDK"
-   ],
-   "score": 96,
-   "category": "MCP Servers",
-   "first_scouted": "2026-11-27T15:30:13.789902+00:00",
-   "demoed_at": "2026-12-16T01:29:05.948570+00:00"
-  },
-  {
-   "full_name": "relayrunner/relayrunner",
-   "owner": "relayrunner",
-   "name": "relayrunner",
-   "url": "https://github.com/relayrunner/relayrunner",
-   "description": "Unified CI routing for GitHub Action runners. Mix self-hosted and cloud providers, without code changes.",
-   "stars": 95,
-   "topics": [
-    "ci",
-    "continuous-deployment",
-    "github-actions",
-    "runners"
-   ],
-   "license": "Apache-2.0",
-   "created_at": "2026-11-03T17:00:40Z",
-   "pushed_at": "2026-12-16T01:21:44Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "8 skills with a valid SKILL.md (e.g. .agents/skills/formal-verification/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 91,
-   "category": "Other",
-   "first_scouted": "2026-12-10T21:15:55.808748+00:00",
-   "demoed_at": "2026-12-16T01:29:05.948570+00:00"
-  },
-  {
-   "full_name": "theromis/Froxel",
-   "owner": "theromis",
-   "name": "Froxel",
-   "url": "https://github.com/theromis/Froxel",
-   "description": "Voxel editor in Rust with a GPU path tracer, glTF export with bones, Rhai scripting, and an MCP server for AI agents. Opens MagicaVoxel .vox.",
-   "stars": 23,
-   "topics": [
-    "3d-modeling",
-    "ai-agents",
-    "egui",
-    "gltf",
-    "magicavoxel",
-    "mcp",
-    "model-context-protocol",
-    "path-tracing"
-   ],
-   "license": "MIT",
-   "created_at": "2026-10-24T21:47:34Z",
-   "pushed_at": "2026-12-16T00:44:10Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/froxel/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 88,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
-   "demoed_at": "2026-12-16T01:29:05.948570+00:00"
-  },
-  {
-   "full_name": "Mayhopar/Starquix",
-   "owner": "Mayhopar",
-   "name": "Starquix",
-   "url": "https://github.com/Mayhopar/Starquix",
-   "description": "Visual editor for Astro websites and agentic harness. Design by hand or with Claude Code and Codex, in the same Astro + Tailwind files. Free, open source, an alternative to Webflow and Framer.",
-   "stars": 69,
-   "topics": [
-    "agentic-harness",
-    "astro",
-    "astro-cms",
-    "astrojs",
-    "claude-code",
-    "cms",
-    "codex",
-    "design-tool"
-   ],
-   "license": "MIT",
-   "created_at": "2026-11-18T19:38:16Z",
-   "pushed_at": "2026-12-15T22:29:38Z",
-   "scout": "repos",
-   "kinds": [
-    "mcp",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "2 skills with a valid SKILL.md (e.g. .claude/skills/design-system/SKILL.md)",
-    "depends on an MCP SDK"
-   ],
-   "score": 91,
-   "category": "MCP Servers",
-   "first_scouted": "2026-12-12T20:59:16.181890+00:00",
-   "demoed_at": "2026-12-16T01:29:05.948570+00:00"
-  },
-  {
-   "full_name": "dosu-ai/seshi",
-   "owner": "dosu-ai",
-   "name": "seshi",
-   "url": "https://github.com/dosu-ai/seshi",
-   "description": "Seshi is an open source toolkit for teams to securely capture, store, and share coding agent sessions",
-   "stars": 40,
-   "topics": [],
-   "license": "MIT",
-   "created_at": "2026-10-29T20:01:13Z",
-   "pushed_at": "2026-12-16T01:03:49Z",
-   "scout": "plugins",
-   "kinds": [
-    "mcp",
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "3 skills with a valid SKILL.md (e.g. .claude/skills/verify-seshi/SKILL.md)",
-    "valid .claude-plugin/marketplace.json",
-    "depends on an MCP SDK"
-   ],
-   "score": 89,
-   "category": "Agents & SDK",
-   "first_scouted": "2026-12-10T21:15:55.808748+00:00",
-   "demoed_at": "2026-12-16T01:29:05.948570+00:00"
-  },
-  {
-   "full_name": "rob1-alt/ui-taste",
-   "owner": "rob1-alt",
-   "name": "ui-taste",
-   "url": "https://github.com/rob1-alt/ui-taste",
-   "description": "UI taste for coding agents: real screens from well-designed products, measured tokens, reference search and an anti-slop review (Claude Code skill)",
-   "stars": 80,
-   "topics": [],
-   "license": "MIT",
-   "created_at": "2026-11-22T10:46:07Z",
-   "pushed_at": "2026-12-16T00:55:27Z",
-   "scout": "plugins",
-   "kinds": [
-    "plugin",
-    "skill"
-   ],
-   "checks": {
-    "skill_manifest": true,
-    "plugin_manifest": true,
-    "readme": true,
-    "licence": true,
-    "active": true,
-    "has_files": true
-   },
-   "notes": [
-    "1 skill with a valid SKILL.md (e.g. skills/ui-taste/SKILL.md)",
-    "valid .claude-plugin/marketplace.json"
-   ],
-   "score": 91,
-   "category": "Skills & Plugins",
-   "first_scouted": "2026-12-09T19:21:03.683558+00:00",
-   "demoed_at": "2026-12-16T01:29:05.948570+00:00"
   }
  ]
 }
