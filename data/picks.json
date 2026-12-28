@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:02:20.463062+00:00",
+ "updated": "2026-12-28T14:47:55.663368+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -27,6 +27,18 @@
     "approved_at": "2026-12-24T12:47:12.274940+00:00"
    },
    {
+    "full_name": "NVlabs/nanolize",
+    "owner": "NVlabs",
+    "name": "nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+    "stars": 4293,
+    "score": 100,
+    "senior": "MCP senior",
+    "reason": "nanolize depends on an MCP SDK; 6 skills with a valid SKILL.md (e.g. nano-code2video/skill/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-28T14:47:55.663368+00:00"
+   },
+   {
     "full_name": "DIYgod/pinky",
     "owner": "DIYgod",
     "name": "pinky",
@@ -44,35 +56,23 @@
     "name": "opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-    "stars": 2675,
+    "stars": 2766,
     "score": 100,
     "senior": "MCP senior",
     "reason": "opentv depends on an MCP SDK; 26 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-18T11:36:02.930042+00:00"
    },
    {
-    "full_name": "TubeLabHQ/youtube-research-skills",
-    "owner": "TubeLabHQ",
-    "name": "youtube-research-skills",
-    "url": "https://github.com/TubeLabHQ/youtube-research-skills",
-    "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
-    "stars": 1517,
-    "score": 99,
-    "senior": "MCP senior",
-    "reason": "youtube-research-skills depends on an MCP SDK; 18 skills with a valid SKILL.md (e.g. skills/audit-channel-risk/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-16T01:31:40.863631+00:00"
-   },
-   {
-    "full_name": "KettuAI/Kettu",
-    "owner": "KettuAI",
-    "name": "Kettu",
-    "url": "https://github.com/KettuAI/Kettu",
-    "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-    "stars": 1388,
+    "full_name": "erkamyaman/safe-anything",
+    "owner": "erkamyaman",
+    "name": "safe-anything",
+    "url": "https://github.com/erkamyaman/safe-anything",
+    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+    "stars": 1391,
     "score": 98,
     "senior": "MCP senior",
-    "reason": "Kettu depends on an MCP SDK",
-    "approved_at": "2026-12-26T11:55:12.728888+00:00"
+    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
+    "approved_at": "2026-12-28T14:47:55.663368+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -125,6 +125,18 @@
     "approved_at": "2026-12-20T11:07:05.608085+00:00"
    },
    {
+    "full_name": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "url": "https://github.com/lymvista/DeskDive",
+    "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+    "stars": 6818,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "DeskDive ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/deskdive/SKILL.md)",
+    "approved_at": "2026-12-28T14:47:55.663368+00:00"
+   },
+   {
     "full_name": "zheznanohana/nekodrop",
     "owner": "zheznanohana",
     "name": "nekodrop",
@@ -135,18 +147,6 @@
     "senior": "Skills & plugins senior",
     "reason": "nekodrop ships a valid SKILL.md or plugin manifest; 16 skills with a valid SKILL.md (e.g. .agents/skills/add-wifi-card/SKILL.md)",
     "approved_at": "2026-12-27T12:02:20.463062+00:00"
-   },
-   {
-    "full_name": "erkamyaman/unslop-anything",
-    "owner": "erkamyaman",
-    "name": "unslop-anything",
-    "url": "https://github.com/erkamyaman/unslop-anything",
-    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-    "stars": 5299,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "unslop-anything ships a valid SKILL.md or plugin manifest; 36 skills with a valid SKILL.md (e.g. rust/app-cases/install-dir.out/skills-out/unslop-anything/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-26T11:55:12.728888+00:00"
    }
   ],
   "Agents & SDK": [
