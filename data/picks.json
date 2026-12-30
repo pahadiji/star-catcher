@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:55:40.622562+00:00",
+ "updated": "2026-12-30T13:07:43.550672+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -44,7 +44,7 @@
     "name": "pinky",
     "url": "https://github.com/DIYgod/pinky",
     "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-    "stars": 3618,
+    "stars": 3718,
     "score": 100,
     "senior": "MCP senior",
     "reason": "pinky depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. docs/SKILL.md)",
@@ -68,7 +68,7 @@
     "name": "safe-anything",
     "url": "https://github.com/erkamyaman/safe-anything",
     "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1391,
+    "stars": 1405,
     "score": 98,
     "senior": "MCP senior",
     "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -118,7 +118,7 @@
     "name": "ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 8289,
+    "stars": 8392,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
@@ -142,7 +142,7 @@
     "name": "nekodrop",
     "url": "https://github.com/zheznanohana/nekodrop",
     "description": "One radio, two worlds, never offline \u2014 native AirDrop on Windows over the Wi-Fi card already inside your laptop. \uff5c \u4e00\u5757\u7f51\u5361\uff0c\u4e24\u4e2a\u4e16\u754c\uff0c\u6c38\u4e0d\u6389\u7ebf \u2014 \u7528\u7b14\u8bb0\u672c\u81ea\u5e26\u65e0\u7ebf\u7f51\u5361\u5728 Windows \u4e0a\u539f\u751f\u6536\u53d1 AirDrop\uff0cWi-Fi \u7167\u5e38\u4e0a\u7f51\uff0c\u65e0\u9700\u5916\u63a5\u7f51\u5361\u3001\u865a\u62df\u673a\u6216 Mac\u3002",
-    "stars": 5697,
+    "stars": 6280,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "nekodrop ships a valid SKILL.md or plugin manifest; 16 skills with a valid SKILL.md (e.g. .agents/skills/add-wifi-card/SKILL.md)",
@@ -150,6 +150,18 @@
    }
   ],
   "Agents & SDK": [
+   {
+    "full_name": "d-kavinraja/openbridge",
+    "owner": "d-kavinraja",
+    "name": "openbridge",
+    "url": "https://github.com/d-kavinraja/openbridge",
+    "description": "Openbridge - Run Claude Code, Codex, Antigravity, OpenCode, Gemini CLI, or serve mode on OpenCode models, signed-in CLIs, API keys, or local servers. OpenBridge starts a short-lived local gateway on 127.0.0.1, keeps your client tools and permissions in charge, and shuts down cleanly when you exit. J",
+    "stars": 117,
+    "score": 92,
+    "senior": "Agents senior",
+    "reason": "openbridge is built on the Anthropic / Claude Agent SDK or MCP; uses the Anthropic / Claude Agent SDK",
+    "approved_at": "2026-12-30T13:07:43.550672+00:00"
+   },
    {
     "full_name": "AryanPatelx/free-model-aggregator",
     "owner": "AryanPatelx",
