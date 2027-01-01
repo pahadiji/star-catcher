@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:28:00.644216+00:00",
+ "updated": "2027-01-01T13:57:41.295611+00:00",
  "picks": {
   "MCP Servers": [
    {
@@ -25,6 +25,18 @@
     "senior": "MCP senior",
     "reason": "fast-anything depends on an MCP SDK; 5 skills with a valid SKILL.md (e.g. skills/fast-anything/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-24T12:47:12.274940+00:00"
+   },
+   {
+    "full_name": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "url": "https://github.com/lymvista/DeskDive",
+    "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
+    "stars": 7535,
+    "score": 100,
+    "senior": "MCP senior",
+    "reason": "DeskDive depends on an MCP SDK; 1 skill with a valid SKILL.md (e.g. skills/deskdive/SKILL.md)",
+    "approved_at": "2026-12-28T14:47:55.663368+00:00"
    },
    {
     "full_name": "NVlabs/nanolize",
@@ -56,23 +68,11 @@
     "name": "opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2",
-    "stars": 2964,
+    "stars": 3002,
     "score": 100,
     "senior": "MCP senior",
     "reason": "opentv depends on an MCP SDK; 28 skills with a valid SKILL.md (e.g. .agents/skills/od-feature-intake/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-18T11:36:02.930042+00:00"
-   },
-   {
-    "full_name": "erkamyaman/safe-anything",
-    "owner": "erkamyaman",
-    "name": "safe-anything",
-    "url": "https://github.com/erkamyaman/safe-anything",
-    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-    "stars": 1408,
-    "score": 98,
-    "senior": "MCP senior",
-    "reason": "safe-anything depends on an MCP SDK; 3 skills with a valid SKILL.md (e.g. plugin/skills/safe-anything/SKILL.md); valid .claude-plugin/marketplace.json",
-    "approved_at": "2026-12-28T14:47:55.663368+00:00"
    }
   ],
   "Skills & Plugins": [
@@ -118,23 +118,11 @@
     "name": "ACE-Music-V1-Flash",
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "stars": 8392,
+    "stars": 9140,
     "score": 100,
     "senior": "Skills & plugins senior",
     "reason": "ACE-Music-V1-Flash ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/acemusic/SKILL.md); valid .claude-plugin/marketplace.json",
     "approved_at": "2026-12-20T11:07:05.608085+00:00"
-   },
-   {
-    "full_name": "lymvista/DeskDive",
-    "owner": "lymvista",
-    "name": "DeskDive",
-    "url": "https://github.com/lymvista/DeskDive",
-    "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
-    "stars": 6818,
-    "score": 100,
-    "senior": "Skills & plugins senior",
-    "reason": "DeskDive ships a valid SKILL.md or plugin manifest; 1 skill with a valid SKILL.md (e.g. skills/deskdive/SKILL.md)",
-    "approved_at": "2026-12-28T14:47:55.663368+00:00"
    },
    {
     "full_name": "zheznanohana/nekodrop",
@@ -147,6 +135,18 @@
     "senior": "Skills & plugins senior",
     "reason": "nekodrop ships a valid SKILL.md or plugin manifest; 16 skills with a valid SKILL.md (e.g. .agents/skills/add-wifi-card/SKILL.md)",
     "approved_at": "2026-12-27T12:02:20.463062+00:00"
+   },
+   {
+    "full_name": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "name": "blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "stars": 6120,
+    "score": 100,
+    "senior": "Skills & plugins senior",
+    "reason": "blood-browser ships a valid SKILL.md or plugin manifest; valid .claude-plugin/marketplace.json",
+    "approved_at": "2027-01-01T13:57:41.295611+00:00"
    }
   ],
   "Agents & SDK": [
